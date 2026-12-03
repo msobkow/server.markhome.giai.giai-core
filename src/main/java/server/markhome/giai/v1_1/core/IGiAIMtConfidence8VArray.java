@@ -22,7 +22,7 @@
  *	code externally, allows external users to access the resulting applications, or the organization is rebranded, merged, or restructured, or if you violate
  *	International or Canadian Legal Restrictions on Software Development and Deployment.
  *
- *	In the event that you purchase a Commercial Distribution License, your License will be terminated if your oganization is rebranded, merged, or restructured, or if
+ *	In the event that you purchase a Commercial Distribution License, your License will be terminated if your organization is rebranded, merged, or restructured, or if
  *	you violate International or Canadian Legal Restrictions on Software Development and Deployment.
  *
  *	In the event that you purchase a Transferrable Commercial License, your License is only terminated if your organization develops or produces illegal software
