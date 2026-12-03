@@ -67,10 +67,10 @@
 	<parent>
 		<groupId>server.markhome</groupId>
 		<artifactId>server.markhome.giai</artifactId>
-		<version>1.1.42-alpha21-202612070000</version>
+		<version>1.1.42-alpha22-202612070000</version>
 	</parent>
 	<artifactId>giai-core</artifactId>
-	<version>1.1.42-alpha21-202612070000</version>
+	<version>1.1.42-alpha22-202612070000</version>
 	<groupId>server.markhome.giai</groupId>
 	<name>giai-core</name>
 	<description>GiAI v1.1 Core Services</description>
@@ -86,10 +86,10 @@
 		<project.build.outputTimestamp>202612070000</project.build.outputTimestamp>
 		<package.mainClass>server.markhome.giai.core.GiAILibEntry</package.mainClass>
 		<package.testMainClass>server.markhome.giai.core.testGiAILibEntry</package.testMainClass>
-		<giai.version>1.1.42-alpha21-202612070000</giai.version>
+		<giai.version>1.1.42-alpha22-202612070000</giai.version>
 		<commons.rc.version>alpha20</commons.rc.version>
 		<giai.rc.version>alpha20</giai.rc.version>
-		<core.giai.version>1.1.42-alpha21-202612070000</core.giai.version>
+		<core.giai.version>1.1.42-alpha22-202612070000</core.giai.version>
 		<core.giai.rc.version>alpha20</core.giai.rc.version>
 		<rat.skip>true</rat.skip>
 		<changes.announcementDirectory>.</changes.announcementDirectory>
