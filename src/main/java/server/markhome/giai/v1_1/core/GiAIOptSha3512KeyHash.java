@@ -75,7 +75,7 @@ import java.util.*;
  *
  * @author msobkow
  */
-public class GiAIOptSha512KeyHash extends GiAISha512KeyHash implements IGiAIOptional, IGiAIOptSha512KeyHash {
+public class GiAIOptSha3512KeyHash extends GiAISha3512KeyHash implements IGiAIOptional, IGiAIOptSha3512KeyHash {
 
 	/**
 	 *	Make this value null.

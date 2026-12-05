@@ -83,8 +83,7 @@ import java.util.Set;
  * @author msobkow
  */
 @JSObject
-public class GiAIMd5KeyHash implements IGiAIMd5KeyHash, Serializable {
-  static final long serialVersionUID = 202612022324L;
+public class GiAIMd5KeyHash extends GiAIAnyObj implements IGiAIMd5KeyHash {
 
   @JSProperty
   protected byte[] bytes;

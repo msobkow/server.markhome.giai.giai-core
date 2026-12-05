@@ -84,8 +84,10 @@ import java.util.Set;
  *
  * @author msobkow
  */
-public class GiAISha384KeyHash extends GiAIKeyHashBase<GiAISha384KeyHash> implements IGiAISha384KeyHash, Serializable {
-  static final long serialVersionUID = 202608160344L;
+@JSObject
+public class GiAISha384KeyHash extends GiAIAnyObj implements IGiAISha384KeyHash {
+
+  @JSProperty
   protected byte[] bytes;
 
   @Override

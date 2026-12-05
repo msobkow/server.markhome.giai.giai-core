@@ -73,7 +73,7 @@ import org.teavm.jso.JSProperty;
  *
  * @author msobkow
  */
-public class GiAIReqSha256KeyHash extends GiAISha256KeyHash implements IGiAIRequired, IGiAIReqSha256KeyHash {
+public class GiAIReqSha3256KeyHash extends GiAISha3256KeyHash implements IGiAIRequired, IGiAIReqSha3256KeyHash {
 
 	/**
 	 *	Is this value null?

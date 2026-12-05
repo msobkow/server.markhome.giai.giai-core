@@ -75,7 +75,7 @@ import java.util.*;
  *
  * @author msobkow
  */
-public class GiAIReqSha384KeyHash extends GiAISha384KeyHash implements IGiAIRequired, IGiAIReqSha384KeyHash {
+public class GiAIReqSha3384KeyHash extends GiAISha3384KeyHash implements IGiAIRequired, IGiAIReqSha3384KeyHash {
 
 	/**
 	 *	Is this value null?
