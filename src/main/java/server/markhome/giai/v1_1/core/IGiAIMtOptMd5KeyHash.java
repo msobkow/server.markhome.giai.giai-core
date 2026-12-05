@@ -137,7 +137,7 @@ public interface IGiAIMtOptMd5KeyHash extends IGiAIMd5KeyHash {
 	 *
 	 *	@return The current value of this instance.
 	 */
-	@JSProperty
+	@JSExport
 	public IGiAIMd5KeyHash get();
 
 	/**
@@ -148,6 +148,19 @@ public interface IGiAIMtOptMd5KeyHash extends IGiAIMd5KeyHash {
 	 *
 	 *	@return The value this instance has after attempting to change the value; if the current value was not the one expected, the current value of the multi-threaded object is returned.  Otherwise the new current value is returned.
 	 */
-	@JSProperty
-	public IGiAIMd5KeyHash set(Md5KeyHash expected, Md5KeyHash value);
+	@JSExport
+	public IGiAIMd5KeyHash set(IGiAIMd5KeyHash expected, IGiAIMd5KeyHash value);
+
+	/**
+	 *	Is this value null?
+	 *	@return true if the value is null, otherwise false
+	 */
+	@JSExport
+	public boolean isNull();
+
+	/**
+	 *	Make this value null.
+	 */
+	@JSExport
+	public IGiAIMd5KeyHash setNull(IGiAIMd5KeyHash expected);
 }
