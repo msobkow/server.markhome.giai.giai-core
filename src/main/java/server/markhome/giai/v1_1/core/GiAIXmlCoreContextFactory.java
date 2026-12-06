@@ -104,7 +104,7 @@ public class GiAIXmlCoreContextFactory implements IGiAIXmlCoreContextFactory {
 	 *	@param parser The Xml parser that is going to own this factory.
 	 */
 	@JSExport
-	public GiAIXmlCoreContextFactory(IGiAIMessageLog log, IGiAIXmlParser parser) {
+	public GiAIXmlCoreContextFactory(IGiAIMessageLog log, IGiAIXmlCoreParser parser) {
 		refParser = IGiAIMtReference.getService().getInstance(parser);
 		if(log == null) {
 			refLog = IGiAIMtReference.getService().getInstance(parser.getLog());
@@ -120,7 +120,7 @@ public class GiAIXmlCoreContextFactory implements IGiAIXmlCoreContextFactory {
 	 *	@param parser The Xml parser that is going to own this factory.
 	 */
 	@JSExport
-	public GiAIXmlCoreContextFactory(IGiAIXmlParser parser) {
+	public GiAIXmlCoreContextFactory(IGiAIXmlCoreParser parser) {
 		refParser = IGiAIMtReference.getService().getInstance(parser);
 		refLog = IGiAIMtReference.getService().getInstance(parser.getLog());
 	}
@@ -160,8 +160,8 @@ public class GiAIXmlCoreContextFactory implements IGiAIXmlCoreContextFactory {
 	 *	@return	The parser that owns this instance.
 	 */
 	@JSExport
-	public IGiAIXmlParser getParser() {
-		IGiAIXmlParser parser = (IGiAIXmlParser)refParser.get();
+	public IGiAIXmlCoreParser getParser() {
+		IGiAIXmlCoreParser parser = (IGiAIXmlCoreParser)refParser.get();
 		return(parser);
 	}
 
@@ -173,8 +173,8 @@ public class GiAIXmlCoreContextFactory implements IGiAIXmlCoreContextFactory {
 	 *	@return The parser which now owns the factory. May be a different instance if the current value was not expected.
 	 */
 	@JSExport
-	public IGiAIXmlParser setParser(IGiAIXmlParser expected, IGiAIXmlParser parser) {
-		IGiAIXmlParser retval = (IGiAIXmlParser)refParser.set(expected, parser);
+	public IGiAIXmlCoreParser setParser(IGiAIXmlCoreParser expected, IGiAIXmlCoreParser parser) {
+		IGiAIXmlCoreParser retval = (IGiAIXmlCoreParser)refParser.set(expected, parser);
 		if (retval != null && refLog.get() == null) {
 			refLog.set(null, retval.getLog());
 		}
