@@ -71,12 +71,12 @@ import org.teavm.jso.JSProperty;
 import java.util.*;
 
 /**
- *	The IGiAIMtLocalTimestamp interface specifies the get() and set(expeted, value) methods for a LocalTimestamp data value.
+ *	The IGiAIMtLocalDateTime interface specifies the get() and set(expeted, value) methods for a LocalDateTime data value.
  *
  *	@since 2026
  *	@author Mark Sobkow (mark.sobkow@gmail.com)
  */
-public interface IGiAIMtLocalTimestamp extends IGiAIAnyObj {
+public interface IGiAIMtLocalDateTime extends IGiAIAnyObj {
 
 	/**
 	 *	The service singleton has to be thread-safe.
@@ -90,11 +90,11 @@ public interface IGiAIMtLocalTimestamp extends IGiAIAnyObj {
 	 *	@return The service singleton.
 	 */
 	@JSExport
-	public static IGiAIMtLocalTimestamp getService() {
-		IGiAIMtLocalTimestamp ref = ((IGiAIMtLocalTimestamp)(singleton.get()));
+	public static IGiAIMtLocalDateTime getService() {
+		IGiAIMtLocalDateTime ref = ((IGiAIMtLocalDateTime)(singleton.get()));
 		if (ref == null) {
-			ref = new GiAIMtLocalTimestamp();
-			ref = (IGiAIMtLocalTimestamp)(singleton.set(null, ref));
+			ref = new GiAIMtLocalDateTime();
+			ref = (IGiAIMtLocalDateTime)(singleton.set(null, ref));
 		}
 		return(ref);
 	}
@@ -102,7 +102,7 @@ public interface IGiAIMtLocalTimestamp extends IGiAIAnyObj {
 	/**
 	 *	The LibEntry object for a package always defines the OIDs for the package.
 	 */
-	public static final long GiAIMTLOCALTIMESTAMP_OID = IGiAIAnyObj.MtLocalTimestampOid;
+	public static final long GiAIMTLOCALTIMESTAMP_OID = IGiAIAnyObj.MtLocalDateTimeOid;
 
 	/**
 	 *	Get the Oid value that implementations return to identify their class.  Note that you cannot count on an interface always returning the same Oid; only concrete implementations will return the same Oid values. Oids are unique in the runtime; one per instantiable class and a minimum of one per interface.
@@ -120,17 +120,17 @@ public interface IGiAIMtLocalTimestamp extends IGiAIAnyObj {
 	 *	@return An instance that provides the service method implementations.
 	 */
 	@JSExport
-	public IGiAIMtLocalTimestamp getInstance();
+	public IGiAIMtLocalDateTime getInstance();
 
 	/**
-	 *	Get an instance that provides the service method implementations specifying the initial LocalTimestamp value.
+	 *	Get an instance that provides the service method implementations specifying the initial LocalDateTime value.
 	 *
 	 *	@param initValue The value to use to initialize the value of the newly created instance.
 	 *
 	 *	@return An instance that provides the service method implementations.
 	 */
 	 @JSExport
-	 public IGiAIMtLocalTimestamp getInstance(LocalTimestamp initValue);
+	 public IGiAIMtLocalDateTime getInstance(LocalDateTime initValue);
 
 	/**
 	 *	Get the value this instance currently references.
@@ -138,7 +138,7 @@ public interface IGiAIMtLocalTimestamp extends IGiAIAnyObj {
 	 *	@return The current value of this instance.
 	 */
 	@JSProperty
-	public LocalTimestamp get();
+	public LocalDateTime get();
 
 	/**
 	 *	Set the <i>value</i> this instance is to reference if the current value matches <i>expected</i>.
@@ -149,5 +149,5 @@ public interface IGiAIMtLocalTimestamp extends IGiAIAnyObj {
 	 *	@return The value this instance has after attempting to change the value; if the current value was not the one expected, the current value of the multi-threaded object is returned.  Otherwise the new current value is returned.
 	 */
 	@JSProperty
-	public LocalTimestamp set(LocalTimestamp expected, LocalTimestamp value);
+	public LocalDateTime set(LocalDateTime expected, LocalDateTime value);
 }

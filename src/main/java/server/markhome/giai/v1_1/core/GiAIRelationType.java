@@ -99,15 +99,15 @@ import java.util.*;
 @SuppressWarnings("unused")
 public enum GiAIRelationType implements IGiAIRelationType {
 
-    Container("C", "Container", "giailib.GiAIRelationType.Container"),
-    Component("O", "Component", "giailib.GiAIRelationType.Component"),
-    Parent("P", "Parent", "giailib.GiAIRelationType.Parent"),
-    Child("C", "Child", "giailib.GiAIRelationType.Child"),
-    Master("M", "Master", "giailib.GiAIRelationType.Master"),
-    Detail("D", "Detail", "giailib.GiAIRelationType.Detail"),
-    Lookup("L", "Lookup", "giailib.GiAIRelationType.Lookup"),
-    Lookup("S", "Superclass", "giailib.GiAIRelationType.Superclass"),
-    Unknown("U", "Unknown", "giailib.GiAIRelationType.Unknown");
+    Container("C", "Container", "giaicore.GiAIRelationType.Container"),
+    Component("O", "Component", "giaicore.GiAIRelationType.Component"),
+    Parent("P", "Parent", "giaicore.GiAIRelationType.Parent"),
+    Child("C", "Child", "giaicore.GiAIRelationType.Child"),
+    Master("M", "Master", "giaicore.GiAIRelationType.Master"),
+    Detail("D", "Detail", "giaicore.GiAIRelationType.Detail"),
+    Lookup("L", "Lookup", "giaicore.GiAIRelationType.Lookup"),
+    Superclass("S", "Superclass", "giaicore.GiAIRelationType.Superclass"),
+    Unknown("U", "Unknown", "giaicore.GiAIRelationType.Unknown");
 
     private final String key;
     private final String label;

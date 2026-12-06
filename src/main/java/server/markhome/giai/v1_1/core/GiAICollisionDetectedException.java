@@ -108,16 +108,16 @@ public class GiAICollisionDetectedException extends GiAIRuntimeException impleme
 		Object argKey)
 	{
 		super(((argKey != null)
-					? String.format(Inz.s("giailib.GiAICollisionDetectedException.pkey"),
+					? String.format(Inz.s("giaicore.GiAICollisionDetectedException.pkey"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 						argKey.toString())
-					: String.format(Inz.s("giailib.GiAICollisionDetectedException.default"),
+					: String.format(Inz.s("giaicore.GiAICollisionDetectedException.default"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")))),
 				((argKey != null)
-					? String.format(Inz.x("giailib.GiAICollisionDetectedException.pkey"),
+					? String.format(Inz.x("giaicore.GiAICollisionDetectedException.pkey"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 						argKey.toString())
-					: String.format(Inz.s("giailib.GiAICollisionDetectedException.default"),
+					: String.format(Inz.s("giaicore.GiAICollisionDetectedException.default"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")))));
 		indexKey = argKey;
 	}
@@ -129,16 +129,16 @@ public class GiAICollisionDetectedException extends GiAIRuntimeException impleme
 		Throwable th)
 	{
 		super(((argKey != null)
-					? String.format(Inz.s("giailib.GiAICollisionDetectedException.pkey"),
+					? String.format(Inz.s("giaicore.GiAICollisionDetectedException.pkey"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 						argKey.toString())
-					: String.format(Inz.s("giailib.GiAICollisionDetectedException.default"),
+					: String.format(Inz.s("giaicore.GiAICollisionDetectedException.default"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")))),
 				((argKey != null)
-					? String.format(Inz.x("giailib.GiAICollisionDetectedException.pkey"),
+					? String.format(Inz.x("giaicore.GiAICollisionDetectedException.pkey"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 						argKey.toString())
-					: String.format(Inz.s("giailib.GiAICollisionDetectedException.default"),
+					: String.format(Inz.s("giaicore.GiAICollisionDetectedException.default"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")))),
 				th);
 		indexKey = argKey;

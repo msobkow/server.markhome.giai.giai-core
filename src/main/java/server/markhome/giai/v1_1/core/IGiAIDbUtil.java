@@ -114,19 +114,7 @@ public interface IGiAIDbUtil extends IGiAIAnyObj {
 	 *	@return Timezone offset in milliseconds
 	 */
 	@JSExport
-	public int getDbServerTZOffsetMillis() {
-		return(GiAIDbUtil_getDbServerTZOffsetMillis());
-	}
-
-	/**
-	 *	Get the database server's timezone offset in milliseconds.
-	 *
-	 *	@return Timezone offset in milliseconds
-	 */
-	@JSExport
-	public static int GiAIDbUtil_getDbServerTZOffsetMillis() {
-		return(dbServerTZOffsetMillis.get());
-	}
+	public int getDbServerTZOffsetMillis();
 
 	/**
 	 *	Set the database server's timezone offset in milliseconds.
@@ -134,19 +122,7 @@ public interface IGiAIDbUtil extends IGiAIAnyObj {
 	 *	@param value Timezone offset in milliseconds
 	 */
 	@JSExport
-	public void setDbServerTZOffsetMillis(int expected, int value) {
-		GiAIDbUtil_setDbServerTZOffsetMillis(expected, value);
-	}
-
-	/**
-	 *	Set the database server's timezone offset in milliseconds.
-	 *
-	 *	@param value Timezone offset in milliseconds
-	 */
-	public static void GiAIDbUtil_setDbServerTZOffsetMillis(int expected, int value) {
-		dbServerTZOffsetMillis.set(expected, value);
-		dbServerTimeZone.set(dbServerTimeZone.get(), null);
-	}
+	public void setDbServerTZOffsetMillis(int expected, int value);
 
 	/**
 	 *	Get the database server's timezone.
@@ -154,38 +130,7 @@ public interface IGiAIDbUtil extends IGiAIAnyObj {
 	 *	@return Database server timezone
 	 */
 	@JSExport
-	public TimeZone getDbServerTimeZone() {
-		return(GiAIDbUtil_getDbServerTimeZone());
-	}
-
-	/**
-	 *	Get the database server's timezone.
-	 *
-	 *	@return Database server timezone
-	 */
-	@JSExport
-	public static TimeZone GiAIDbUtil_getDbServerTimeZone() {
-		if(dbServerTimeZone.get() == null) {
-			int secondsOnly = dbServerTZOffsetMillis.get() / 1000;
-			int minutesOnly = secondsOnly / 60;
-			int absMinutes = (minutesOnly < 0) ? (0 - minutesOnly) : minutesOnly;
-			int minutes = absMinutes % 60;
-			int hours = absMinutes / 60;
-			StringBuilder buff = new StringBuilder();
-			Formatter fmt = new Formatter(buff);
-			if(minutesOnly < 0) {
-				buff.append("GMT-");
-			}
-			else {
-				buff.append("GMT+");
-			}
-			fmt.format("%1$02d", hours);
-			fmt.format("%1$02d", minutes);
-			dbServerTimeZone.set(dbServerTimeZone.get(), TimeZone.getTimeZone(buff.toString()));
-			fmt.close();
-		}
-		return(dbServerTimeZone.get());
-	}
+	public TimeZone getDbServerTimeZone();
 
 	/**
 	 *	Set the database server's timezone.
@@ -195,156 +140,5 @@ public interface IGiAIDbUtil extends IGiAIAnyObj {
 	 *	@return Database server timezone
 	 */
 	@JSExport
-	public TimeZone setDbServerTimeZone(TimeZone expected, TimeZone tz) {
-		return(GiAIDbUtil_setDbServerTimeZone(expected, tz));
-	}
-
-	/**
-	 *	Set the database server's timezone.
-	 *
-	 *	@param tz Database server timezone
-	 *
-	 *	@return Database server timezone
-	 */
-	@JSExport
-	public static TimeZone GiAIDbUtil_setDbServerTimeZone(TimeZone expected, TimeZone tz) {
-		if(tz == null) {
-			throw IGiAIInvalidArgumentException.getService().newInstance("TimeZone tz is null");
-		}
-		dbServerTimeZone.set(expected, tz);
-		dbServerTZOffsetMillis.set(dbServerTZOffsetMillis.get(), tz.getRawOffset());
-		return(dbServerTimeZone.get());
-	}
-
-	/**
-	 *	Get a database server adjusted Calendar instance.
-	 *
-	 *	@param Calendar value to be adjusted
-	 *
-	 *	@return Database server adjusted Calendar instance.
-	 */
-	@JSExport
-	public Calendar getDbServerCalendar(Calendar value) {
-		return(GiAIDbUtil_getDbServerCalendar(value));
-	}
-
-	/**
-	 *	Get a database server adjusted Calendar instance.
-	 *
-	 *	@param Calendar value to be adjusted
-	 *
-	 *	@return Database server adjusted Calendar instance.
-	 */
-	@JSExport
-	public static Calendar GiAIDbUtil_getDbServerCalendar(Calendar value) {
-		if(value == null) {
-			return(null);
-		}
-		Calendar cal = Calendar.getInstance(getDbServerTimeZone());
-		cal.setTimeInMillis(value.getTimeInMillis());
-		return(cal);
-	}
-
-	/**
-	 *	Get a UTC adjusted Calendar instance.
-	 *
-	 *	@param Calendar value to be adjusted
-	 *
-	 *	@return UTC adjusted Calendar instance.
-	 */
-	@JSExport
-	public Calendar GiAIDbUtil_getUTCCalendar(Calendar value) {
-		return(GiAIDbUtil_getUTCCalendar(value));
-	}
-
-	/**
-	 *	Get a UTC adjusted Calendar instance.
-	 *
-	 *	@param Calendar value to be adjusted
-	 *
-	 *	@return UTC adjusted Calendar instance.
-	 */
-	@JSExport
-	public static Calendar GiAIDbUtil_getUTCCalendar(Calendar value);// {
-//		if(value == null) {
-//			return(null);
-//		}
-//		Calendar cal = Calendar.getInstance(tzUTC);
-//		cal.setTimeInMillis(value.getTimeInMillis());
-//		return(cal);
-//	}
-
-	/**
-	 *	Get a UTC adjusted LocalDate instance.
-	 *
-	 *	@param LocalDate value to be adjusted
-	 *
-	 *	@return UTC adjusted LocalDate instance.
-	 */
-	@JSExport
-	public LocalDate getUTCLocalDate(LocalDate value);// {
-//		return(GiAIDbUtil_getUTCLocalDate(LocalDate value));
-//	}
-
-	/**
-	 *	Get a UTC adjusted LocalDate instance.
-	 *
-	 *	@param LocalDate value to be adjusted
-	 *
-	 *	@return UTC adjusted LocalDate instance.
-	 */
-	@JSExport
-	public static LocalDate GiAIDbUtil_getUTCLocalDate(LocalDate value) {
-		if(value == null) {
-			return(null);
-		}
-		LocalDate cal = LocalDate.getInstance(getDbServerTimeZone());
-		cal.setTimeInMillis(value.getTimeInMillis());
-		return(cal);
-	}
-
-	public static LocalDate GiAIDbUtil_setUTCLocalDate(LocalDate expected, LocalDate value);// {
-//		if(value == null) {
-//			return(null);
-//		}
-//		LocalDate cal = LocalDate.getInstance(tzUTC);
-//		cal.setTimeInMillis(value.getTimeInMillis());
-//		return(cal);
-//	}
-
-	public static LocalTime GiAIDbUtil_getDbServerLocalTime(LocalTime value) {
-		if(value == null) {
-			return(null);
-		}
-		LocalTime cal = LocalTime.getInstance(getDbServerTimeZone());
-		cal.setTimeInMillis(value.getTimeInMillis());
-		return(cal);
-	}
-
-	public static LocalTime GiAIDbUtil_getUTCLocalTime(LocalTime value);// {
-//		if(value == null) {
-//			return(null);
-//		}
-//		LocalTime cal = LocalTime.getInstance(tzUTC);
-//		cal.setTimeInMillis(value.getTimeInMillis());
-//		return(cal);
-//	}
-
-	public static LocalDateTime GiAIDbUtil_getDbServerLocalDateTime(LocalDateTime value) {
-		if(value == null) {
-			return(null);
-		}
-		LocalDateTime cal = LocalDateTime.getInstance(getDbServerTimeZone());
-		cal.setTimeInMillis(value.getTimeInMillis());
-		return(cal);
-	}
-
-	public static LocalDateTime GiAIDbUtil_getUTCLocalDateTime(LocalDateTime value);// {
-//		if(value == null) {
-//			return(null);
-//		}
-//		LocalDateTime cal = LocalDateTime.getInstance(tzUTC);
-//		cal.setTimeInMillis(value.getTimeInMillis());
-//		return(cal);
-//	}
+	public TimeZone setDbServerTimeZone(TimeZone expected, TimeZone tz);
 }

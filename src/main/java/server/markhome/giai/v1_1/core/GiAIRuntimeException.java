@@ -101,10 +101,10 @@ public class GiAIRuntimeException extends RuntimeException implements IGiAIRunti
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIRuntimeException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIRuntimeException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIRuntimeException.TcmnMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIRuntimeException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -116,11 +116,11 @@ public class GiAIRuntimeException extends RuntimeException implements IGiAIRunti
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIRuntimeException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIRuntimeException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIRuntimeException.TcmnMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIRuntimeException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -133,12 +133,12 @@ public class GiAIRuntimeException extends RuntimeException implements IGiAIRunti
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIRuntimeException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIRuntimeException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIRuntimeException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIRuntimeException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
@@ -154,13 +154,13 @@ public class GiAIRuntimeException extends RuntimeException implements IGiAIRunti
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIRuntimeException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIRuntimeException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIRuntimeException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIRuntimeException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
@@ -173,10 +173,10 @@ public class GiAIRuntimeException extends RuntimeException implements IGiAIRunti
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIRuntimeException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIRuntimeException.FldMsg"),
 				enFieldName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIRuntimeException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIRuntimeException.FldMsg"),
 				(xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: ""));
 	}
@@ -188,10 +188,10 @@ public class GiAIRuntimeException extends RuntimeException implements IGiAIRunti
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIRuntimeException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIRuntimeException.FldMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIRuntimeException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIRuntimeException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -204,11 +204,11 @@ public class GiAIRuntimeException extends RuntimeException implements IGiAIRunti
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIRuntimeException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIRuntimeException.FldMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIRuntimeException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIRuntimeException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -222,12 +222,12 @@ public class GiAIRuntimeException extends RuntimeException implements IGiAIRunti
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIRuntimeException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIRuntimeException.FldArgMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIRuntimeException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIRuntimeException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
@@ -244,13 +244,13 @@ public class GiAIRuntimeException extends RuntimeException implements IGiAIRunti
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIRuntimeException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIRuntimeException.FldArgMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIRuntimeException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIRuntimeException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,

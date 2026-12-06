@@ -78,7 +78,7 @@ import java.util.*;
  *	@since 2016
  *	@author Mark Sobkow (mark.sobkow@gmail.com)
  */
-public interface IGiAIAnyObj extends JSObject {
+public interface IGiAIAnyObj {
 
 	/**
 	 *	The service singleton has to be thread-safe.
@@ -1205,13 +1205,13 @@ public interface IGiAIAnyObj extends JSObject {
 	public final static long MtLocalTimeVArrayOid = MtLocalTimeOid | ArrayOid | InstanceOid;
 
 	@JSProperty
-	public final static long MtLocalTimestampOid = 0x560000L;
+	public final static long MtLocalDateTimeOid = 0x560000L;
 
 	@JSProperty
-	public final static long MtLocalTimestampArrayOid = MtLocalTimestampOid | ArrayOid;
+	public final static long MtLocalDateTimeArrayOid = MtLocalDateTimeOid | ArrayOid;
 
 	@JSProperty
-	public final static long MtLocalTimestampVArrayOid = MtLocalTimestampOid | ArrayOid | InstanceOid;
+	public final static long MtLocalDateTimeVArrayOid = MtLocalDateTimeOid | ArrayOid | InstanceOid;
 
 	@JSProperty
 	public final static long MtTzDateOid = 0x570000L;

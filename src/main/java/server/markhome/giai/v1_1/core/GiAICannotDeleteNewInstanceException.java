@@ -98,10 +98,10 @@ public class GiAICannotDeleteNewInstanceException extends GiAIRuntimeException i
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -113,11 +113,11 @@ public class GiAICannotDeleteNewInstanceException extends GiAIRuntimeException i
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -130,12 +130,12 @@ public class GiAICannotDeleteNewInstanceException extends GiAIRuntimeException i
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -151,13 +151,13 @@ public class GiAICannotDeleteNewInstanceException extends GiAIRuntimeException i
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -170,10 +170,10 @@ public class GiAICannotDeleteNewInstanceException extends GiAIRuntimeException i
 	// 	String enMsg,
 	// 	String xMsg)
 	// {
-	// 	super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+	// 	super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 	// 			enFieldName,
 	// 			(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-	// 	this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+	// 	this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 	// 			(xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName,
 	// 			(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: ""));
 	// }
@@ -185,10 +185,10 @@ public class GiAICannotDeleteNewInstanceException extends GiAIRuntimeException i
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -201,11 +201,11 @@ public class GiAICannotDeleteNewInstanceException extends GiAIRuntimeException i
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -219,12 +219,12 @@ public class GiAICannotDeleteNewInstanceException extends GiAIRuntimeException i
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldArgMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -241,13 +241,13 @@ public class GiAICannotDeleteNewInstanceException extends GiAIRuntimeException i
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldArgMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -257,23 +257,23 @@ public class GiAICannotDeleteNewInstanceException extends GiAIRuntimeException i
 	
 	public GiAICannotDeleteNewInstanceException getInstance()
 	{
-		super(String.format(Inz.s("giailib.GiAICannotDeleteNewInstanceException.default"), "").trim());
-		this.localMessage = String.format(Inz.x("giailib.GiAICannnotMoveEditedObjectException.default"), "").trim();
+		super(String.format(Inz.s("giaicore.GiAICannotDeleteNewInstanceException.default"), "").trim());
+		this.localMessage = String.format(Inz.x("giaicore.GiAICannnotMoveEditedObjectException.default"), "").trim();
 	}
 
 	public GiAICannotDeleteNewInstanceException getInstance(Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAICannotDeleteNewInstanceException.default"), "").trim(), th);
-		this.localMessage = String.format(Inz.x("giailib.GiAICannotDeleteNewInstanceException.default"), "").trim();
+		super(String.format(Inz.s("giaicore.GiAICannotDeleteNewInstanceException.default"), "").trim(), th);
+		this.localMessage = String.format(Inz.x("giaicore.GiAICannotDeleteNewInstanceException.default"), "").trim();
 	}
 
 	public GiAICannotDeleteNewInstanceException getInstance(
 		Class<?> throwingClass,
 		String methName)
 	{
-		super(String.format(Inz.s("giailib.GiAICannotDeleteNewInstanceException.default"),
+		super(String.format(Inz.s("giaicore.GiAICannotDeleteNewInstanceException.default"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAICannotDeleteNewInstanceException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAICannotDeleteNewInstanceException.default"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 
@@ -282,10 +282,10 @@ public class GiAICannotDeleteNewInstanceException extends GiAIRuntimeException i
 		String methName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAICannotDeleteNewInstanceException.default"),
+		super(String.format(Inz.s("giaicore.GiAICannotDeleteNewInstanceException.default"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : "")),
 			th);
-		this.localMessage = String.format(Inz.x("giailib.GiAICannotDeleteNewInstanceException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAICannotDeleteNewInstanceException.default"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 
@@ -294,9 +294,9 @@ public class GiAICannotDeleteNewInstanceException extends GiAIRuntimeException i
 		String xFieldName,
 		String methName)
 	{
-		super(String.format(Inz.s("giailib.GiAICannotDeleteNewInstanceException.default"),
+		super(String.format(Inz.s("giaicore.GiAICannotDeleteNewInstanceException.default"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAICannotDeleteNewInstanceException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAICannotDeleteNewInstanceException.default"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 	public GiAICannotDeleteNewInstanceException getInstance(
@@ -305,10 +305,10 @@ public class GiAICannotDeleteNewInstanceException extends GiAIRuntimeException i
 		String methName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAICannotDeleteNewInstanceException.default"),
+		super(String.format(Inz.s("giaicore.GiAICannotDeleteNewInstanceException.default"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : "")),
 			th);
-		this.localMessage = String.format(Inz.x("giailib.GiAICannotDeleteNewInstanceException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAICannotDeleteNewInstanceException.default"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 

@@ -96,10 +96,10 @@ public class GiAICannotMoveEditedObjectException extends GiAIInvalidStateExcepti
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -111,11 +111,11 @@ public class GiAICannotMoveEditedObjectException extends GiAIInvalidStateExcepti
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -128,12 +128,12 @@ public class GiAICannotMoveEditedObjectException extends GiAIInvalidStateExcepti
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -149,13 +149,13 @@ public class GiAICannotMoveEditedObjectException extends GiAIInvalidStateExcepti
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -168,10 +168,10 @@ public class GiAICannotMoveEditedObjectException extends GiAIInvalidStateExcepti
 	// 	String enMsg,
 	// 	String xMsg)
 	// {
-	// 	super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+	// 	super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 	// 			enFieldName,
 	// 			(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-	// 	this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+	// 	this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 	// 			(xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName,
 	// 			(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: ""));
 	// }
@@ -183,10 +183,10 @@ public class GiAICannotMoveEditedObjectException extends GiAIInvalidStateExcepti
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -199,11 +199,11 @@ public class GiAICannotMoveEditedObjectException extends GiAIInvalidStateExcepti
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -217,12 +217,12 @@ public class GiAICannotMoveEditedObjectException extends GiAIInvalidStateExcepti
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldArgMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -239,13 +239,13 @@ public class GiAICannotMoveEditedObjectException extends GiAIInvalidStateExcepti
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldArgMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -255,23 +255,23 @@ public class GiAICannotMoveEditedObjectException extends GiAIInvalidStateExcepti
 	
 	public GiAICannotMoveEditedObjectException getInstance()
 	{
-		super(String.format(Inz.s("giailib.GiAICannnotMoveEditedObjectException.default"), "").trim());
-		this.localMessage = String.format(Inz.x("giailib.GiAICannnotMoveEditedObjectException.default"), "").trim();
+		super(String.format(Inz.s("giaicore.GiAICannnotMoveEditedObjectException.default"), "").trim());
+		this.localMessage = String.format(Inz.x("giaicore.GiAICannnotMoveEditedObjectException.default"), "").trim();
 	}
 
 	public GiAICannotMoveEditedObjectException getInstance(Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAICannnotMoveEditedObjectException.default"), "").trim(), th);
-		this.localMessage = String.format(Inz.x("giailib.GiAICannnotMoveEditedObjectException.default"), "").trim();
+		super(String.format(Inz.s("giaicore.GiAICannnotMoveEditedObjectException.default"), "").trim(), th);
+		this.localMessage = String.format(Inz.x("giaicore.GiAICannnotMoveEditedObjectException.default"), "").trim();
 	}
 
 	public GiAICannotMoveEditedObjectException getInstance(
 		Class<?> throwingClass,
 		String methName)
 	{
-		super(String.format(Inz.s("giailib.GiAIEditAlreadyOpenException.default"),
+		super(String.format(Inz.s("giaicore.GiAIEditAlreadyOpenException.default"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAICannnotMoveEditedObjectException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAICannnotMoveEditedObjectException.default"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 
@@ -280,10 +280,10 @@ public class GiAICannotMoveEditedObjectException extends GiAIInvalidStateExcepti
 		String methName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAICannnotMoveEditedObjectException.default"),
+		super(String.format(Inz.s("giaicore.GiAICannnotMoveEditedObjectException.default"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : "")),
 			th);
-		this.localMessage = String.format(Inz.x("giailib.GiAICannnotMoveEditedObjectException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAICannnotMoveEditedObjectException.default"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 
@@ -292,9 +292,9 @@ public class GiAICannotMoveEditedObjectException extends GiAIInvalidStateExcepti
 		String xFieldName,
 		String methName)
 	{
-		super(String.format(Inz.s("giailib.GiAICannnotMoveEditedObjectException.default"),
+		super(String.format(Inz.s("giaicore.GiAICannnotMoveEditedObjectException.default"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAICannnotMoveEditedObjectException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAICannnotMoveEditedObjectException.default"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 	public GiAICannotMoveEditedObjectException getInstance(
@@ -303,10 +303,10 @@ public class GiAICannotMoveEditedObjectException extends GiAIInvalidStateExcepti
 		String methName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAICannnotMoveEditedObjectException.default"),
+		super(String.format(Inz.s("giaicore.GiAICannnotMoveEditedObjectException.default"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? "." + methName + "()" : "")),
 			th);
-		this.localMessage = String.format(Inz.x("giailib.GiAICannnotMoveEditedObjectException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAICannnotMoveEditedObjectException.default"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 

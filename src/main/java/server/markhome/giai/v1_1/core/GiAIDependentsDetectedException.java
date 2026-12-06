@@ -149,10 +149,10 @@ public class GiAIDependentsDetectedException extends GiAIInvalidStateException i
 		Throwable th)
 	{
 		super(
-				String.format(Inz.s("giailib.GiAIDependentsDetectedException.sqlexcept"),
+				String.format(Inz.s("giaicore.GiAIDependentsDetectedException.sqlexcept"),
 					(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")),
 					th.getMessage()),
-				String.format(Inz.x("giailib.GiAIDependentsDetectedException.sqlexcept"),
+				String.format(Inz.x("giaicore.GiAIDependentsDetectedException.sqlexcept"),
 					(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")),
 					th.getMessage()),
 				th);
@@ -164,16 +164,16 @@ public class GiAIDependentsDetectedException extends GiAIInvalidStateException i
 		Object indexKey)
 	{
 		super(((indexKey != null)
-					? String.format(Inz.s("giailib.GiAIDependentsDetectedException.indexKey"),
+					? String.format(Inz.s("giaicore.GiAIDependentsDetectedException.indexKey"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 						indexKey.toString())
-					: String.format(Inz.s("giailib.GiAIDependentsDetectedException.default"),
+					: String.format(Inz.s("giaicore.GiAIDependentsDetectedException.default"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")))),
 				((indexKey != null)
-					? String.format(Inz.x("giailib.GiAIDependentsDetectedException.indexKey"),
+					? String.format(Inz.x("giaicore.GiAIDependentsDetectedException.indexKey"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")),
 						indexKey.toString())
-					: String.format(Inz.s("giailib.GiAIDependentsDetectedException.default"),
+					: String.format(Inz.s("giaicore.GiAIDependentsDetectedException.default"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")))));
 		this.indexKey = indexKey;
 	}
@@ -185,16 +185,16 @@ public class GiAIDependentsDetectedException extends GiAIInvalidStateException i
 		Throwable th)
 	{
 		super(((indexKey != null)
-					? String.format(Inz.s("giailib.GiAIDependentsDetectedException.indexKey"),
+					? String.format(Inz.s("giaicore.GiAIDependentsDetectedException.indexKey"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 						indexKey.toString())
-					: String.format(Inz.s("giailib.GiAIDependentsDetectedException.default"),
+					: String.format(Inz.s("giaicore.GiAIDependentsDetectedException.default"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")))),
 				((indexKey != null)
-					? String.format(Inz.x("giailib.GiAIDependentsDetectedException.indexKey"),
+					? String.format(Inz.x("giaicore.GiAIDependentsDetectedException.indexKey"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")),
 						indexKey.toString())
-					: String.format(Inz.s("giailib.GiAIDependentsDetectedException.default"),
+					: String.format(Inz.s("giaicore.GiAIDependentsDetectedException.default"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")))),
 				th);
 		this.indexKey = indexKey;
@@ -212,20 +212,20 @@ public class GiAIDependentsDetectedException extends GiAIInvalidStateException i
 		Object indexKey)
 	{
 		super(((indexKey != null) ?
-				String.format(Inz.s("giailib.GiAIDependentsDetectedException.indexKey"),
+				String.format(Inz.s("giaicore.GiAIDependentsDetectedException.indexKey"),
 					(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 					enRelationType, enRelationName, enTargetName, indexKey.toString())
-				: String.format(Inz.s("giailib.GiAIDependentsDetectedException.default"),
+				: String.format(Inz.s("giaicore.GiAIDependentsDetectedException.default"),
 					(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 					enRelationType, enRelationName, enTargetName)),
 			((indexKey != null) ?
-				String.format(Inz.x("giailib.GiAIDependentsDetectedException.indexKey"),
+				String.format(Inz.x("giaicore.GiAIDependentsDetectedException.indexKey"),
 					(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")),
 					(xRelationType != null && !xRelationType.isEmpty()) ? xRelationType : enRelationType,
 					(xRelationName != null && !xRelationName.isEmpty()) ? xRelationName : enRelationName,
 					(xTargetName != null && !xTargetName.isEmpty()) ? xTargetName : enTargetName,
 					indexKey.toString())
-				: String.format(Inz.s("giailib.GiAIDependentsDetectedException.default"),
+				: String.format(Inz.s("giaicore.GiAIDependentsDetectedException.default"),
 					(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")),
 					(xRelationType != null && !xRelationType.isEmpty()) ? xRelationType : enRelationType,
 					(xRelationName != null && !xRelationName.isEmpty()) ? xRelationName : enRelationName,
@@ -252,20 +252,20 @@ public class GiAIDependentsDetectedException extends GiAIInvalidStateException i
 		Throwable th)
 	{
 		super(((indexKey != null) ?
-				String.format(Inz.s("giailib.GiAIDependentsDetectedException.indexKey"),
+				String.format(Inz.s("giaicore.GiAIDependentsDetectedException.indexKey"),
 					(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 					enRelationType, enRelationName, enTargetName, indexKey.toString())
-				: String.format(Inz.s("giailib.GiAIDependentsDetectedException.default"),
+				: String.format(Inz.s("giaicore.GiAIDependentsDetectedException.default"),
 					(throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 					enRelationType, enRelationName, enTargetName)),
 			((indexKey != null) ?
-				String.format(Inz.x("giailib.GiAIDependentsDetectedException.indexKey"),
+				String.format(Inz.x("giaicore.GiAIDependentsDetectedException.indexKey"),
 					(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")),
 					(xRelationType != null && !xRelationType.isEmpty()) ? xRelationType : enRelationType,
 					(xRelationName != null && !xRelationName.isEmpty()) ? xRelationName : enRelationName,
 					(xTargetName != null && !xTargetName.isEmpty()) ? xTargetName : enTargetName,
 					indexKey.toString())
-				: String.format(Inz.s("giailib.GiAIDependentsDetectedException.default"),
+				: String.format(Inz.s("giaicore.GiAIDependentsDetectedException.default"),
 					(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")),
 					(xRelationType != null && !xRelationType.isEmpty()) ? xRelationType : enRelationType,
 					(xRelationName != null && !xRelationName.isEmpty()) ? xRelationName : enRelationName,

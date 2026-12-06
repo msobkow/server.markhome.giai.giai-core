@@ -101,10 +101,10 @@ public class GiAIPermissionDeniedException extends GiAIRuntimeException implemen
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIPermissionDeniedException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIPermissionDeniedException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIPermissionDeniedException.TcmnMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIPermissionDeniedException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -116,11 +116,11 @@ public class GiAIPermissionDeniedException extends GiAIRuntimeException implemen
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIPermissionDeniedException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIPermissionDeniedException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIPermissionDeniedException.TcmnMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIPermissionDeniedException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -133,12 +133,12 @@ public class GiAIPermissionDeniedException extends GiAIRuntimeException implemen
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIPermissionDeniedException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIPermissionDeniedException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIPermissionDeniedException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIPermissionDeniedException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -154,13 +154,13 @@ public class GiAIPermissionDeniedException extends GiAIRuntimeException implemen
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIPermissionDeniedException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIPermissionDeniedException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIPermissionDeniedException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIPermissionDeniedException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -173,10 +173,10 @@ public class GiAIPermissionDeniedException extends GiAIRuntimeException implemen
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIPermissionDeniedException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIPermissionDeniedException.FldMsg"),
 				enFieldName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIPermissionDeniedException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIPermissionDeniedException.FldMsg"),
 				(xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: ""));
 	}
@@ -188,10 +188,10 @@ public class GiAIPermissionDeniedException extends GiAIRuntimeException implemen
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIPermissionDeniedException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIPermissionDeniedException.FldMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIPermissionDeniedException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIPermissionDeniedException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -204,11 +204,11 @@ public class GiAIPermissionDeniedException extends GiAIRuntimeException implemen
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIPermissionDeniedException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIPermissionDeniedException.FldMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIPermissionDeniedException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIPermissionDeniedException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -222,12 +222,12 @@ public class GiAIPermissionDeniedException extends GiAIRuntimeException implemen
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIPermissionDeniedException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIPermissionDeniedException.FldArgMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIPermissionDeniedException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIPermissionDeniedException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -244,13 +244,13 @@ public class GiAIPermissionDeniedException extends GiAIRuntimeException implemen
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIPermissionDeniedException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIPermissionDeniedException.FldArgMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIPermissionDeniedException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIPermissionDeniedException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -259,17 +259,17 @@ public class GiAIPermissionDeniedException extends GiAIRuntimeException implemen
 
 	public GiAIPermissionDeniedException getInstance()
 	{
-		super(String.format(Inz.s("giailib.GiAIPermissionDenied.default"), "").trim());
-		this.localMessage = String.format(Inz.x("giailib.GiAIPermissionDenied.default"), "").trim();
+		super(String.format(Inz.s("giaicore.GiAIPermissionDenied.default"), "").trim());
+		this.localMessage = String.format(Inz.x("giaicore.GiAIPermissionDenied.default"), "").trim();
 	}
 
 	public GiAIPermissionDeniedException getInstance(
 		Class<?> throwingClass,
 		String methName)
 	{
-		super(String.format(Inz.s("giailib.GiAIPermissionDenied.default"),
+		super(String.format(Inz.s("giaicore.GiAIPermissionDenied.default"),
 				throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")).trim());
-		this.localMessage = String.format(Inz.x("giailib.GiAIPermissionDenied.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIPermissionDenied.default"),
 				throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")).trim();
 	}
 
@@ -278,10 +278,10 @@ public class GiAIPermissionDeniedException extends GiAIRuntimeException implemen
 		String methName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIPermissionDenied.default"),
+		super(String.format(Inz.s("giaicore.GiAIPermissionDenied.default"),
 				throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")).trim(),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIPermissionDenied.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIPermissionDenied.default"),
 				throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")).trim();
 	}
 
@@ -293,13 +293,13 @@ public class GiAIPermissionDeniedException extends GiAIRuntimeException implemen
 		String tableName,
 		String userId)
 	{
-		super(String.format(Inz.s("giailib.GiAIPermissionDenied.full"),
+		super(String.format(Inz.s("giaicore.GiAIPermissionDenied.full"),
 				throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 			permGroupName,
 			schemaName,
 			tableName,
 			userId));
-		this.localMessage = String.format(Inz.x("giailib.GiAIPermissionDenied.full"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIPermissionDenied.full"),
 				throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 			permGroupName,
 			schemaName,
@@ -316,14 +316,14 @@ public class GiAIPermissionDeniedException extends GiAIRuntimeException implemen
 		String userId,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIPermissionDenied.full"),
+		super(String.format(Inz.s("giaicore.GiAIPermissionDenied.full"),
 				throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 			permGroupName,
 			schemaName,
 			tableName,
 			userId),
 		th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIPermissionDenied.full"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIPermissionDenied.full"),
 				throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 			permGroupName,
 			schemaName,

@@ -112,10 +112,10 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -127,11 +127,11 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -144,12 +144,12 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -165,13 +165,13 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -184,10 +184,10 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 				enFieldName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 				(xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: ""));
 	}
@@ -199,10 +199,10 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -215,11 +215,11 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -233,12 +233,12 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldArgMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -255,13 +255,13 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldArgMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -270,17 +270,17 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 
 	public GiAIUnresolvedRelationException getInstance()
 	{
-		super(String.format(Inz.s("giailib.GiAIUnresolvedRelationException.default"), ""));
-		this.localMessage = String.format(Inz.x("giailib.GiAIUnresolvedRelationException.default"), "");
+		super(String.format(Inz.s("giaicore.GiAIUnresolvedRelationException.default"), ""));
+		this.localMessage = String.format(Inz.x("giaicore.GiAIUnresolvedRelationException.default"), "");
 	}
 
 	public GiAIUnresolvedRelationException getInstance(
 		Class<?> throwingClass,
 		String methName)
 	{
-		super(String.format(Inz.s("giailib.GiAIUnresolvedRelationException.default"),
+		super(String.format(Inz.s("giaicore.GiAIUnresolvedRelationException.default"),
 					throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIUnresolvedRelationException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIUnresolvedRelationException.default"),
 					throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 
@@ -289,10 +289,10 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		String methName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIUnresolvedRelationException.default"),
+		super(String.format(Inz.s("giaicore.GiAIUnresolvedRelationException.default"),
 					throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 					th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIUnresolvedRelationException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIUnresolvedRelationException.default"),
 					throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 
@@ -302,10 +302,10 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		String methName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIUnresolvedRelationException.default"),
+		super(String.format(Inz.s("giaicore.GiAIUnresolvedRelationException.default"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 			th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIUnresolvedRelationException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIUnresolvedRelationException.default"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 
@@ -320,24 +320,24 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		String xTargetName,
 		Object indexKey)
 	{
-		super((indexKey != null) ? String.format(Inz.s("giailib.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
+		super((indexKey != null) ? String.format(Inz.s("giaicore.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
 					throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					enRelationType,
 					enRelationName,
 					indexKey.toString(),
 					enTargetName)
-				: String.format(Inz.s("giailib.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
+				: String.format(Inz.s("giaicore.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
 					throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					enRelationType,
 					enRelationName,
 					enTargetName));
-		this.localMessage = (indexKey != null) ? String.format(Inz.x("giailib.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
+		this.localMessage = (indexKey != null) ? String.format(Inz.x("giaicore.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
 					throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					(xRelationType != null && !xRelationType.isEmpty()) ? xRelationType : enRelationType,
 					(xRelationName != null && !xRelationName.isEmpty()) ? xRelationName : enRelationName,
 					indexKey.toString(),
 					(xTargetName != null && !xTargetName.isEmpty()) ? xTargetName : enTargetName)
-				: String.format(Inz.x("giailib.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
+				: String.format(Inz.x("giaicore.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
 					throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					(xRelationType != null && !xRelationType.isEmpty()) ? xRelationType : enRelationType,
 					(xRelationName != null && !xRelationName.isEmpty()) ? xRelationName : enRelationName,
@@ -363,25 +363,25 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		Object indexKey,
 		Throwable th)
 	{
-		super((indexKey != null) ? String.format(Inz.s("giailib.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
+		super((indexKey != null) ? String.format(Inz.s("giaicore.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
 					throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					enRelationType,
 					enRelationName,
 					indexKey.toString(),
 					enTargetName)
-				: String.format(Inz.s("giailib.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
+				: String.format(Inz.s("giaicore.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
 					throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					enRelationType,
 					enRelationName,
 					enTargetName),
 			th);
-		this.localMessage = (indexKey != null) ? String.format(Inz.x("giailib.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
+		this.localMessage = (indexKey != null) ? String.format(Inz.x("giaicore.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
 					throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					(xRelationType != null && !xRelationType.isEmpty()) ? xRelationType : enRelationType,
 					(xRelationName != null && !xRelationName.isEmpty()) ? xRelationName : enRelationName,
 					indexKey.toString(),
 					(xTargetName != null && !xTargetName.isEmpty()) ? xTargetName : enTargetName)
-				: String.format(Inz.x("giailib.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
+				: String.format(Inz.x("giaicore.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
 					throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					(xRelationType != null && !xRelationType.isEmpty()) ? xRelationType : enRelationType,
 					(xRelationName != null && !xRelationName.isEmpty()) ? xRelationName : enRelationName,
@@ -407,24 +407,24 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		String xTargetName,
 		Object indexKey)
 	{
-		super((indexKey != null) ? String.format(Inz.s("giailib.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
+		super((indexKey != null) ? String.format(Inz.s("giaicore.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
 					enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					enRelationType,
 					enRelationName,
 					indexKey.toString(),
 					enTargetName)
-				: String.format(Inz.s("giailib.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
+				: String.format(Inz.s("giaicore.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
 					enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					enRelationType,
 					enRelationName,
 					enTargetName));
-		this.localMessage = (indexKey != null) ? String.format(Inz.x("giailib.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
+		this.localMessage = (indexKey != null) ? String.format(Inz.x("giaicore.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
 					((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					(xRelationType != null && !xRelationType.isEmpty()) ? xRelationType : enRelationType,
 					(xRelationName != null && !xRelationName.isEmpty()) ? xRelationName : enRelationName,
 					indexKey.toString(),
 					(xTargetName != null && !xTargetName.isEmpty()) ? xTargetName : enTargetName)
-				: String.format(Inz.x("giailib.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
+				: String.format(Inz.x("giaicore.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
 					((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					(xRelationType != null && !xRelationType.isEmpty()) ? xRelationType : enRelationType,
 					(xRelationName != null && !xRelationName.isEmpty()) ? xRelationName : enRelationName,
@@ -451,25 +451,25 @@ public class GiAIUnresolvedRelationException extends GiAIInvalidStateException i
 		Object indexKey,
 		Throwable th)
 	{
-		super((indexKey != null) ? String.format(Inz.s("giailib.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
+		super((indexKey != null) ? String.format(Inz.s("giaicore.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
 					enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					enRelationType,
 					enRelationName,
 					indexKey.toString(),
 					enTargetName)
-				: String.format(Inz.s("giailib.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
+				: String.format(Inz.s("giaicore.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
 					enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					enRelationType,
 					enRelationName,
 					enTargetName),
 			th);
-		this.localMessage = (indexKey != null) ? String.format(Inz.x("giailib.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
+		this.localMessage = (indexKey != null) ? String.format(Inz.x("giaicore.GiAIUnresolvedRelationException.fullkey"),//%1$s%2$s relation %3$s key %4%s referencing %5$s could not be resolved
 					((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					(xRelationType != null && !xRelationType.isEmpty()) ? xRelationType : enRelationType,
 					(xRelationName != null && !xRelationName.isEmpty()) ? xRelationName : enRelationName,
 					indexKey.toString(),
 					(xTargetName != null && !xTargetName.isEmpty()) ? xTargetName : enTargetName)
-				: String.format(Inz.x("giailib.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
+				: String.format(Inz.x("giaicore.GiAIUnresolvedRelationException.fullnokey"),//%1$s%2$s relation %3$s referencing %4$s could not be resolved
 					((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 					(xRelationType != null && !xRelationType.isEmpty()) ? xRelationType : enRelationType,
 					(xRelationName != null && !xRelationName.isEmpty()) ? xRelationName : enRelationName,

@@ -197,10 +197,10 @@ public class GiAIInvalidStateException extends GiAIRuntimeException implements I
 		String enReason,
 		String xReason)
 	{
-		super(String.format(Inz.s("giailib.GiAIInvalidStateException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIInvalidStateException.TcmnMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				enReason),
-			String.format(Inz.x("giailib.GiAIInvalidStateException.TcmnMsg"),
+			String.format(Inz.x("giaicore.GiAIInvalidStateException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				xReason));
 	}
@@ -212,10 +212,10 @@ public class GiAIInvalidStateException extends GiAIRuntimeException implements I
 		String xReason,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIInvalidStateException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIInvalidStateException.TcmnMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				enReason),
-		String.format(Inz.x("giailib.GiAIInvalidStateException.TcmnMsg"),
+		String.format(Inz.x("giaicore.GiAIInvalidStateException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				xReason),
 			th);
@@ -228,10 +228,10 @@ public class GiAIInvalidStateException extends GiAIRuntimeException implements I
 		String enReason,
 		String xReason)
 	{
-		super(String.format(Inz.s("giailib.GiAIInvalidStateException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIInvalidStateException.FldMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				enReason),
-		String.format(Inz.x("giailib.GiAIInvalidStateException.FldMsg"),
+		String.format(Inz.x("giaicore.GiAIInvalidStateException.FldMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				xReason));
 	}
@@ -244,10 +244,10 @@ public class GiAIInvalidStateException extends GiAIRuntimeException implements I
 		String xReason,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIInvalidStateException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIInvalidStateException.FldMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				enReason),
-		String.format(Inz.x("giailib.GiAIInvalidStateException.FldMsg"),
+		String.format(Inz.x("giaicore.GiAIInvalidStateException.FldMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				xReason),
 				th);

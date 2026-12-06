@@ -103,10 +103,10 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 	// 	String enMsg,
 	// 	String xMsg)
 	// {
-	// 	super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnMsg"),
+	// 	super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnMsg"),
 	// 			throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 	// 			(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-	// 	this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnMsg"),
+	// 	this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnMsg"),
 	// 			throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 	// 			(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	// }
@@ -118,11 +118,11 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 	// 	String xMsg,
 	// 	Throwable th)
 	// {
-	// 	super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnMsg"),
+	// 	super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnMsg"),
 	// 			throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 	// 			(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 	// 			th);
-	// 	this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnMsg"),
+	// 	this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnMsg"),
 	// 			throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 	// 			(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	// }
@@ -135,12 +135,12 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -156,13 +156,13 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -175,10 +175,10 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 	// 	String enMsg,
 	// 	String xMsg)
 	// {
-	// 	super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+	// 	super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 	// 			enFieldName,
 	// 			(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-	// 	this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+	// 	this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 	// 			(xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName,
 	// 			(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: ""));
 	// }
@@ -190,10 +190,10 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 	// 	String enMsg,
 	// 	String xMsg)
 	// {
-	// 	super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+	// 	super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 	// 			enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 	// 			(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-	// 	this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+	// 	this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 	// 			((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 	// 			(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	// }
@@ -206,11 +206,11 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 	// 	String xMsg,
 	// 	Throwable th)
 	// {
-	// 	super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+	// 	super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 	// 			enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 	// 			(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 	// 			th);
-	// 	this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+	// 	this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 	// 			((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 	// 			(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	// }
@@ -224,12 +224,12 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldArgMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -246,13 +246,13 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldArgMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -261,9 +261,9 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 
 	public GiAIUnrecognizedAttributeException getInstance()
 	{
-		super(String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.default"),
+		super(String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.default"),
 				"").trim());
-		this.localMessage = String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.default"),
 				"").trim();
 	}
 
@@ -271,9 +271,9 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 		Class<?> throwingClass,
 		String methName)
 	{
-		super(String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.default"),
+		super(String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.default"),
 				throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.default"),
 				throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 
@@ -284,30 +284,30 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 		String attrName)
 	{
 		super((locInfo != null && !locInfo.isEmpty()) ?
-					((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.locattr"),
+					((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.locattr"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							locInfo,
 							attrName)
-					: String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.loc"),
+					: String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.loc"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							locInfo))
-				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.attr"),
+				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.attr"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							attrName)
-					: String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.default"),
+					: String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.default"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""))));
 		this.localMessage = (locInfo != null && !locInfo.isEmpty()) ?
-					((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.locattr"),
+					((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.locattr"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							locInfo,
 							attrName)
-					: String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.loc"),
+					: String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.loc"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							locInfo))
-				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.attr"),
+				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.attr"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							attrName)
-					: String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.default"),
+					: String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.default"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")));
 		this.locInfo = locInfo;
 		this.attrName = attrName;
@@ -321,31 +321,31 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 		Throwable th)
 	{
 		super((locInfo != null && !locInfo.isEmpty()) ?
-					((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.locattr"),
+					((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.locattr"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							locInfo,
 							attrName)
-					: String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.loc"),
+					: String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.loc"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							locInfo))
-				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.attr"),
+				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.attr"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							attrName)
-					: String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.default"),
+					: String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.default"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""))),
 			th);
 		this.localMessage = (locInfo != null && !locInfo.isEmpty()) ?
-					((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.locattr"),
+					((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.locattr"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							locInfo,
 							attrName)
-					: String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.loc"),
+					: String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.loc"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							locInfo))
-				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.attr"),
+				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.attr"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							attrName)
-					: String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.default"),
+					: String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.default"),
 							throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")));
 		this.locInfo = locInfo;
 		this.attrName = attrName;
@@ -358,9 +358,9 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 		String xFieldName,
 		String methName)
 	{
-		super(String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.default"),
+		super(String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.default"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.default"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 
@@ -372,30 +372,30 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 		String attrName)
 	{
 		super((locInfo != null && !locInfo.isEmpty()) ?
-					((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.locattr"),
+					((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.locattr"),
 							(enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 							locInfo,
 							attrName)
-					: String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.loc"),
+					: String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.loc"),
 							(enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 							locInfo))
-				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.attr"),
+				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.attr"),
 							(enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 							attrName)
-					: String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.default"),
+					: String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.default"),
 							(enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")))));
 		this.localMessage = (locInfo != null && !locInfo.isEmpty()) ?
-					((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.locattr"),
+					((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.locattr"),
 							(((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 							locInfo,
 							attrName)
-					: String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.loc"),
+					: String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.loc"),
 							(((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 							locInfo))
-				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.attr"),
+				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.attr"),
 							((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							attrName)
-					: String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.default"),
+					: String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.default"),
 							((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")));
 		this.locInfo = locInfo;
 		this.attrName = attrName;
@@ -410,31 +410,31 @@ public class GiAIUnrecognizedAttributeException extends GiAIInvalidStateExceptio
 		Throwable th)
 	{
 		super((locInfo != null && !locInfo.isEmpty()) ?
-					((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.locattr"),
+					((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.locattr"),
 							enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							locInfo,
 							attrName)
-					: String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.loc"),
+					: String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.loc"),
 							enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							locInfo))
-				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.attr"),
+				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.attr"),
 							enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							attrName)
-					: String.format(Inz.s("giailib.GiAIUnrecognizedAttributeException.default"),
+					: String.format(Inz.s("giaicore.GiAIUnrecognizedAttributeException.default"),
 							enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""))),
 			th);
 		this.localMessage = (locInfo != null && !locInfo.isEmpty()) ?
-					((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.locattr"),
+					((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.locattr"),
 							((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							locInfo,
 							attrName)
-					: String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.loc"),
+					: String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.loc"),
 							((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							locInfo))
-				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.attr"),
+				: ((attrName != null && attrName.length() > 0) ? String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.attr"),
 							((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 							attrName)
-					: String.format(Inz.x("giailib.GiAIUnrecognizedAttributeException.default"),
+					: String.format(Inz.x("giaicore.GiAIUnrecognizedAttributeException.default"),
 							((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")));
 		this.locInfo = locInfo;
 		this.attrName = attrName;

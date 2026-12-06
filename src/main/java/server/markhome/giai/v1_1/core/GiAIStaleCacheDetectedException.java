@@ -104,10 +104,10 @@ public class GiAIStaleCacheDetectedException extends GiAIInvalidStateException i
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -119,11 +119,11 @@ public class GiAIStaleCacheDetectedException extends GiAIInvalidStateException i
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -136,12 +136,12 @@ public class GiAIStaleCacheDetectedException extends GiAIInvalidStateException i
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -157,13 +157,13 @@ public class GiAIStaleCacheDetectedException extends GiAIInvalidStateException i
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -176,10 +176,10 @@ public class GiAIStaleCacheDetectedException extends GiAIInvalidStateException i
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 				enFieldName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 				(xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: ""));
 	}
@@ -191,10 +191,10 @@ public class GiAIStaleCacheDetectedException extends GiAIInvalidStateException i
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -207,11 +207,11 @@ public class GiAIStaleCacheDetectedException extends GiAIInvalidStateException i
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -225,12 +225,12 @@ public class GiAIStaleCacheDetectedException extends GiAIInvalidStateException i
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldArgMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -247,13 +247,13 @@ public class GiAIStaleCacheDetectedException extends GiAIInvalidStateException i
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldArgMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -262,23 +262,23 @@ public class GiAIStaleCacheDetectedException extends GiAIInvalidStateException i
 
 	public GiAIStaleCacheDetectedException getInstance()
 	{
-		super(String.format(Inz.s("giailib.GiAIStaleCacheDetectedException.default"), "").trim());
-		this.localMessage = String.format(Inz.x("giailib.GiAIStaleCacheDetectedException.default"), "").trim();
+		super(String.format(Inz.s("giaicore.GiAIStaleCacheDetectedException.default"), "").trim());
+		this.localMessage = String.format(Inz.x("giaicore.GiAIStaleCacheDetectedException.default"), "").trim();
 	}
 
 	public GiAIStaleCacheDetectedException getInstance(Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIStaleCacheDetectedException.default"), "").trim(), th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIStaleCacheDetectedException.default"), "").trim();
+		super(String.format(Inz.s("giaicore.GiAIStaleCacheDetectedException.default"), "").trim(), th);
+		this.localMessage = String.format(Inz.x("giaicore.GiAIStaleCacheDetectedException.default"), "").trim();
 	}
 
 	public GiAIStaleCacheDetectedException getInstance(
 		Class<?> throwingClass,
 		String methName)
 	{
-		super(String.format(Inz.s("giailib.GiAIStaleCacheDetectedException.default"),
+		super(String.format(Inz.s("giaicore.GiAIStaleCacheDetectedException.default"),
 				throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIStaleCacheDetectedException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIStaleCacheDetectedException.default"),
 				throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 
@@ -287,10 +287,10 @@ public class GiAIStaleCacheDetectedException extends GiAIInvalidStateException i
 		String methName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIStaleCacheDetectedException.default"),
+		super(String.format(Inz.s("giaicore.GiAIStaleCacheDetectedException.default"),
 				throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 			th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIStaleCacheDetectedException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIStaleCacheDetectedException.default"),
 				throwingClass.getName() + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""));
 	}
 
@@ -304,37 +304,37 @@ public class GiAIStaleCacheDetectedException extends GiAIInvalidStateException i
 		Object argKey)
 	{
 		super(((enTargetTable != null && !enTargetTable.isEmpty()) ?
-					((argKey != null) ? String.format(Inz.s("giailib.GiAIStaleCacheDetectedException.causetargetkey"),//"%1$sStale cache detected due to %2$s by %3$s key %4$s"
+					((argKey != null) ? String.format(Inz.s("giaicore.GiAIStaleCacheDetectedException.causetargetkey"),//"%1$sStale cache detected due to %2$s by %3$s key %4$s"
 							throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 							enMsgCause,
 							enTargetTable,
 							argKey.toString())
-						: String.format(Inz.s("giailib.GiAIStaleCacheDetectedException.causetarget"),//"%1$sStale cache detected due to %2$s by %3$s
+						: String.format(Inz.s("giaicore.GiAIStaleCacheDetectedException.causetarget"),//"%1$sStale cache detected due to %2$s by %3$s
 							throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 							enMsgCause,
 							enTargetTable))
-					: ((argKey != null) ? String.format(Inz.s("giailib.GiAIStaleCacheDetectedException.causekey"),//"%1$sStale cache detected due to %2$s key %4$s"
+					: ((argKey != null) ? String.format(Inz.s("giaicore.GiAIStaleCacheDetectedException.causekey"),//"%1$sStale cache detected due to %2$s key %4$s"
 							throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 							enMsgCause,
 							argKey.toString())
-						: String.format(Inz.s("giailib.GiAIStaleCacheDetectedException.cause"),//"%1$sStale cache detected due to %2$s
+						: String.format(Inz.s("giaicore.GiAIStaleCacheDetectedException.cause"),//"%1$sStale cache detected due to %2$s
 							throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 							enMsgCause))));
 		this.localMessage = (((xTargetTable != null && !xTargetTable.isEmpty()) || (enTargetTable != null && !enTargetTable.isEmpty()) ?
-					((argKey != null) ? String.format(Inz.x("giailib.GiAIStaleCacheDetectedException.causetargetkey"),//"%1$sStale cache detected due to %2$s by %3$s key %4$s"
+					((argKey != null) ? String.format(Inz.x("giaicore.GiAIStaleCacheDetectedException.causetargetkey"),//"%1$sStale cache detected due to %2$s by %3$s key %4$s"
 							throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : ""),
 							((xMsgCause != null && !xMsgCause.isEmpty()) ? xMsgCause : enMsgCause),
 							(xTargetTable != null && !xTargetTable.isEmpty()) ? xTargetTable : enTargetTable,
 							argKey.toString())
-						: String.format(Inz.x("giailib.GiAIStaleCacheDetectedException.causetarget"),//"%1$sStale cache detected due to %2$s by %3$s
+						: String.format(Inz.x("giaicore.GiAIStaleCacheDetectedException.causetarget"),//"%1$sStale cache detected due to %2$s by %3$s
 							throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : ""),
 							((xMsgCause != null && !xMsgCause.isEmpty()) ? xMsgCause : enMsgCause),
 							(xTargetTable != null && !xTargetTable.isEmpty()) ? xTargetTable : enTargetTable))
-					: ((argKey != null) ? String.format(Inz.x("giailib.GiAIStaleCacheDetectedException.causekey"),//"%1$sStale cache detected due to %2$s key %4$s"
+					: ((argKey != null) ? String.format(Inz.x("giaicore.GiAIStaleCacheDetectedException.causekey"),//"%1$sStale cache detected due to %2$s key %4$s"
 							throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : ""),
 							((xMsgCause != null && !xMsgCause.isEmpty()) ? xMsgCause : enMsgCause),
 							argKey.toString())
-						: String.format(Inz.x("giailib.GiAIStaleCacheDetectedException.cause"),//"%1$sStale cache detected due to %2$s
+						: String.format(Inz.x("giaicore.GiAIStaleCacheDetectedException.cause"),//"%1$sStale cache detected due to %2$s
 							throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : ""),
 							((xMsgCause != null && !xMsgCause.isEmpty()) ? xMsgCause : enMsgCause)))));
 		this.enMsgCause = enMsgCause;
@@ -355,38 +355,38 @@ public class GiAIStaleCacheDetectedException extends GiAIInvalidStateException i
 		Throwable th)
 	{
 		super(((enTargetTable != null && !enTargetTable.isEmpty()) ?
-					((argKey != null) ? String.format(Inz.s("giailib.GiAIStaleCacheDetectedException.causetargetkey"),//"%1$sStale cache detected due to %2$s by %3$s key %4$s"
+					((argKey != null) ? String.format(Inz.s("giaicore.GiAIStaleCacheDetectedException.causetargetkey"),//"%1$sStale cache detected due to %2$s by %3$s key %4$s"
 							throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 							enMsgCause,
 							enTargetTable,
 							argKey.toString())
-						: String.format(Inz.s("giailib.GiAIStaleCacheDetectedException.causetarget"),//"%1$sStale cache detected due to %2$s by %3$s
+						: String.format(Inz.s("giaicore.GiAIStaleCacheDetectedException.causetarget"),//"%1$sStale cache detected due to %2$s by %3$s
 							throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 							enMsgCause,
 							enTargetTable))
-					: ((argKey != null) ? String.format(Inz.s("giailib.GiAIStaleCacheDetectedException.causekey"),//"%1$sStale cache detected due to %2$s key %4$s"
+					: ((argKey != null) ? String.format(Inz.s("giaicore.GiAIStaleCacheDetectedException.causekey"),//"%1$sStale cache detected due to %2$s key %4$s"
 							throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 							enMsgCause,
 							argKey.toString())
-						: String.format(Inz.s("giailib.GiAIStaleCacheDetectedException.cause"),//"%1$sStale cache detected due to %2$s
+						: String.format(Inz.s("giaicore.GiAIStaleCacheDetectedException.cause"),//"%1$sStale cache detected due to %2$s
 							throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 							enMsgCause))),
 			th);
 		this.localMessage = (((xTargetTable != null && !xTargetTable.isEmpty()) || (enTargetTable != null && !enTargetTable.isEmpty()) ?
-					((argKey != null) ? String.format(Inz.x("giailib.GiAIStaleCacheDetectedException.causetargetkey"),//"%1$sStale cache detected due to %2$s by %3$s key %4$s"
+					((argKey != null) ? String.format(Inz.x("giaicore.GiAIStaleCacheDetectedException.causetargetkey"),//"%1$sStale cache detected due to %2$s by %3$s key %4$s"
 							throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : ""),
 							((xMsgCause != null && !xMsgCause.isEmpty()) ? xMsgCause : enMsgCause),
 							(xTargetTable != null && !xTargetTable.isEmpty()) ? xTargetTable : enTargetTable,
 							argKey.toString())
-						: String.format(Inz.x("giailib.GiAIStaleCacheDetectedException.causetarget"),//"%1$sStale cache detected due to %2$s by %3$s
+						: String.format(Inz.x("giaicore.GiAIStaleCacheDetectedException.causetarget"),//"%1$sStale cache detected due to %2$s by %3$s
 							throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : ""),
 							((xMsgCause != null && !xMsgCause.isEmpty()) ? xMsgCause : enMsgCause),
 							(xTargetTable != null && !xTargetTable.isEmpty()) ? xTargetTable : enTargetTable))
-					: ((argKey != null) ? String.format(Inz.x("giailib.GiAIStaleCacheDetectedException.causekey"),//"%1$sStale cache detected due to %2$s key %4$s"
+					: ((argKey != null) ? String.format(Inz.x("giaicore.GiAIStaleCacheDetectedException.causekey"),//"%1$sStale cache detected due to %2$s key %4$s"
 							throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : ""),
 							((xMsgCause != null && !xMsgCause.isEmpty()) ? xMsgCause : enMsgCause),
 							argKey.toString())
-						: String.format(Inz.x("giailib.GiAIStaleCacheDetectedException.cause"),//"%1$sStale cache detected due to %2$s
+						: String.format(Inz.x("giaicore.GiAIStaleCacheDetectedException.cause"),//"%1$sStale cache detected due to %2$s
 							throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : ""),
 							((xMsgCause != null && !xMsgCause.isEmpty()) ? xMsgCause : enMsgCause)))));
 		this.enMsgCause = enMsgCause;

@@ -139,10 +139,10 @@ public class GiAIDbException extends GiAIRuntimeException implements IGiAIDbExce
 		String methName,
 		Throwable th)
 	{
-		super(	String.format(Inz.s("giailib.GiAIDbException.sqlexcept"),
+		super(	String.format(Inz.s("giaicore.GiAIDbException.sqlexcept"),
 					(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")),
 					th.getMessage()),
-				String.format(Inz.x("giailib.GiAIDbException.sqlexcept"),
+				String.format(Inz.x("giaicore.GiAIDbException.sqlexcept"),
 					(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")),
 					th.getMessage()),
 				th);
@@ -154,16 +154,16 @@ public class GiAIDbException extends GiAIRuntimeException implements IGiAIDbExce
 		Object indexKey)
 	{
 		super(((indexKey != null)
-					? String.format(Inz.s("giailib.GiAIDbException.pkey"),
+					? String.format(Inz.s("giaicore.GiAIDbException.pkey"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")),
 						indexKey.toString())
-					: String.format(Inz.s("giailib.GiAIDbException.default"),
+					: String.format(Inz.s("giaicore.GiAIDbException.default"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")))),
 				((indexKey != null)
-					? String.format(Inz.x("giailib.GiAIDbException.pkey"),
+					? String.format(Inz.x("giaicore.GiAIDbException.pkey"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")),
 						indexKey.toString())
-					: String.format(Inz.s("giailib.GiAIDbException.default"),
+					: String.format(Inz.s("giaicore.GiAIDbException.default"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")))));
 		this.indexKey = indexKey;
 	}
@@ -175,16 +175,16 @@ public class GiAIDbException extends GiAIRuntimeException implements IGiAIDbExce
 		Throwable th)
 	{
 		super(((indexKey != null)
-					? String.format(Inz.s("giailib.GiAIDbException.pkey"),
+					? String.format(Inz.s("giaicore.GiAIDbException.pkey"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")),
 						indexKey.toString())
-					: String.format(Inz.s("giailib.GiAIDbException.default"),
+					: String.format(Inz.s("giaicore.GiAIDbException.default"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")))),
 				((indexKey != null)
-					? String.format(Inz.x("giailib.GiAIDbException.pkey"),
+					? String.format(Inz.x("giaicore.GiAIDbException.pkey"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")),
 						indexKey.toString())
-					: String.format(Inz.s("giailib.GiAIDbException.default"),
+					: String.format(Inz.s("giaicore.GiAIDbException.default"),
 						(throwingClass.getName() + ((methName != null && !methName.isEmpty())? ("." + methName + "()") : "")))),
 			th);
 		this.indexKey = indexKey;

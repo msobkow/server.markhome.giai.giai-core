@@ -81,7 +81,7 @@ import org.xml.sax.SAXException;
  *	XmlCoreElementParser instances.
  */
 @JSExport
-public class GiAIXmlCoreElementHandler extends GiAIAnyObj implements IGiAIXmlCoreElementHandler {
+public class GiAIXmlCoreElementHandler implements IGiAIXmlCoreElementHandler {
 
 	/**
 	 *	The XML Core Parser which owns this Element Handler.

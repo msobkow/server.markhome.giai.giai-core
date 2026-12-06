@@ -71,12 +71,12 @@ import org.teavm.jso.JSProperty;
 import java.util.*;
 
 /**
- *	The IGiAIMtLocalTimestampVArray interface specifies the get() and set(expeted, value) methods for a LocalTimestamp data value.
+ *	The IGiAIMtLocalDateTimeArray interface specifies the get() and set(expeted, value) methods for a LocalDateTime data value.
  *
  *	@since 2026
  *	@author Mark Sobkow (mark.sobkow@gmail.com)
  */
-public interface IGiAIMtLocalTimestampVArray extends IGiAIAnyObj {
+public interface IGiAIMtLocalDateTimeArray extends IGiAIAnyObj {
 
 	/**
 	 *	The service singleton has to be thread-safe.
@@ -90,11 +90,11 @@ public interface IGiAIMtLocalTimestampVArray extends IGiAIAnyObj {
 	 *	@return The service singleton.
 	 */
 	@JSExport
-	public static IGiAIMtLocalTimestampVArray getService() {
-		IGiAIMtLocalTimestampVArray ref = ((IGiAIMtLocalTimestampVArray)(singleton.get()));
+	public static IGiAIMtLocalDateTimeArray getService() {
+		IGiAIMtLocalDateTimeArray ref = ((IGiAIMtLocalDateTimeArray)(singleton.get()));
 		if (ref == null) {
-			ref = new GiAIMtLocalTimestampVArray();
-			ref = (IGiAIMtLocalTimestampVArray)(singleton.set(null, ref));
+			ref = new GiAIMtLocalDateTimeArray();
+			ref = (IGiAIMtLocalDateTimeArray)(singleton.set(null, ref));
 		}
 		return(ref);
 	}
@@ -102,7 +102,7 @@ public interface IGiAIMtLocalTimestampVArray extends IGiAIAnyObj {
 	/**
 	 *	The LibEntry object for a package always defines the OIDs for the package.
 	 */
-	public static final long GiAIMTLOCALTIMESTAMPVARRAY_OID = IGiAIAnyObj.MtLocalTimestampVArrayOid;
+	public static final long GiAIMTLOCALTIMESTAMPARRAY_OID = IGiAIAnyObj.MtLocalDateTimeArrayOid;
 
 	/**
 	 *	Get the Oid value that implementations return to identify their class.  Note that you cannot count on an interface always returning the same Oid; only concrete implementations will return the same Oid values. Oids are unique in the runtime; one per instantiable class and a minimum of one per interface.
@@ -111,7 +111,7 @@ public interface IGiAIMtLocalTimestampVArray extends IGiAIAnyObj {
 	 */
 	@JSExport
 	public static long getOid() {
-		return(GiAIMTLOCALTIMESTAMPVARRAY_OID);
+		return(GiAIMTLOCALTIMESTAMPARRAY_OID);
 	}
 
 	/**
@@ -120,17 +120,17 @@ public interface IGiAIMtLocalTimestampVArray extends IGiAIAnyObj {
 	 *	@return An instance that provides the service method implementations.
 	 */
 	@JSExport
-	public IGiAIMtLocalTimestampVArray getInstance();
+	public IGiAIMtLocalDateTimeArray getInstance();
 
 	/**
-	 *	Get an instance that provides the service method implementations specifying the initial LocalTimestampVArray value.
+	 *	Get an instance that provides the service method implementations specifying the initial LocalDateTimeArray value.
 	 *
 	 *	@param initValue The value to use to initialize the value of the newly created instance.
 	 *
 	 *	@return An instance that provides the service method implementations.
 	 */
 	 @JSExport
-	 public IGiAIMtLocalTimestampVArray getInstance(ArrayList<LocalTimestamp> initValue);
+	 public IGiAIMtLocalDateTimeArray getInstance(LocalDateTime[] initValue);
 
 	/**
 	 *	Get the value this instance currently references.
@@ -138,7 +138,7 @@ public interface IGiAIMtLocalTimestampVArray extends IGiAIAnyObj {
 	 *	@return The current value of this instance.
 	 */
 	@JSProperty
-	public ArrayList<LocalTimestamp> get();
+	public LocalDateTime[] get();
 
 	/**
 	 *	Set the <i>value</i> this instance is to reference if the current value matches <i>expected</i>.
@@ -149,5 +149,5 @@ public interface IGiAIMtLocalTimestampVArray extends IGiAIAnyObj {
 	 *	@return The value this instance has after attempting to change the value; if the current value was not the one expected, the current value of the multi-threaded object is returned.  Otherwise the new current value is returned.
 	 */
 	@JSProperty
-	public ArrayList<LocalTimestamp> set(ArrayList<LocalTimestamp> expected, ArrayList<LocalTimestamp> value);
+	public LocalDateTime[] set(LocalDateTime[] expected, LocalDateTime[] value);
 }

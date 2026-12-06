@@ -85,7 +85,7 @@ import java.util.Set;
  * @author msobkow
  */
 @JSObject
-public class GiAISha3256KeyHash extends GiAIAnyObj implements IGiAISha3256KeyHash {
+public class GiAISha3256KeyHash implements IGiAISha3256KeyHash {
 
   @JSProperty
   protected byte[] bytes;

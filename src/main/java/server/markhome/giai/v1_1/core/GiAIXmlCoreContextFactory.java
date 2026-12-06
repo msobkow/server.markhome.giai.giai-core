@@ -104,7 +104,7 @@ public class GiAIXmlCoreContextFactory implements IGiAIXmlCoreContextFactory {
 	 *	@param parser The Xml parser that is going to own this factory.
 	 */
 	@JSExport
-	public GiAIXmlCoreContextFactory(IGiAMessageLog log, IGiAIXmlParser parser) {
+	public GiAIXmlCoreContextFactory(IGiAIMessageLog log, IGiAIXmlParser parser) {
 		refParser = IGiAIMtReference.getService().getInstance(parser);
 		if(log == null) {
 			refLog = IGiAIMtReference.getService().getInstance(parser.getLog());

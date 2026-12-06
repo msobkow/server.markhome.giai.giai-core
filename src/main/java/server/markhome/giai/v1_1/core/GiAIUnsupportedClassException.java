@@ -99,10 +99,10 @@ public class GiAIUnsupportedClassException extends GiAIInvalidStateException imp
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -114,11 +114,11 @@ public class GiAIUnsupportedClassException extends GiAIInvalidStateException imp
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -131,12 +131,12 @@ public class GiAIUnsupportedClassException extends GiAIInvalidStateException imp
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -152,13 +152,13 @@ public class GiAIUnsupportedClassException extends GiAIInvalidStateException imp
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.TcmnArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -171,10 +171,10 @@ public class GiAIUnsupportedClassException extends GiAIInvalidStateException imp
 	// 	String enMsg,
 	// 	String xMsg)
 	// {
-	// 	super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+	// 	super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 	// 			enFieldName,
 	// 			(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: "")));
-	// 	this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+	// 	this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 	// 			(xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName,
 	// 			(((enMsg != null) && (enMsg.length() > 0)) ? enMsg	: ""));
 	// }
@@ -186,10 +186,10 @@ public class GiAIUnsupportedClassException extends GiAIInvalidStateException imp
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -202,11 +202,11 @@ public class GiAIUnsupportedClassException extends GiAIInvalidStateException imp
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				(((xMsg != null) && (xMsg.length() > 0)) ? xMsg : (enMsg != null && enMsg.length() > 0) ? enMsg : ""));
 	}
@@ -220,12 +220,12 @@ public class GiAIUnsupportedClassException extends GiAIInvalidStateException imp
 		String enMsg,
 		String xMsg)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldArgMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -242,13 +242,13 @@ public class GiAIUnsupportedClassException extends GiAIInvalidStateException imp
 		String xMsg,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIArgumentException.FldArgMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName,
 				(((enMsg != null) && (enMsg.length() > 0)) ? enMsg : "")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIArgumentException.FldArgMsg"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName)	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName,
@@ -257,17 +257,17 @@ public class GiAIUnsupportedClassException extends GiAIInvalidStateException imp
 
 	public GiAIUnsupportedClassException getInstance()
 	{
-		super(String.format(Inz.s("giailib.GiAIUnsupportedClassException.default"), ""));//%1$sUnsupported class
-		this.localMessage = String.format(Inz.x("giailib.GiAIUnsupportedClassException.default"), "");
+		super(String.format(Inz.s("giaicore.GiAIUnsupportedClassException.default"), ""));//%1$sUnsupported class
+		this.localMessage = String.format(Inz.x("giaicore.GiAIUnsupportedClassException.default"), "");
 	}
 
 	public GiAIUnsupportedClassException getInstance(
 		Class<?> throwingClass,
 		String methName)
 	{
-		super(String.format(Inz.s("giailib.GiAIUnsupportedClassException.default"),
+		super(String.format(Inz.s("giaicore.GiAIUnsupportedClassException.default"),
 				throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " ")));
-		this.localMessage = String.format(Inz.x("giailib.GiAIUnsupportedClassException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIUnsupportedClassException.default"),
 				throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "));
 	}
 
@@ -276,10 +276,10 @@ public class GiAIUnsupportedClassException extends GiAIInvalidStateException imp
 		String methName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIUnsupportedClassException.default"),
+		super(String.format(Inz.s("giaicore.GiAIUnsupportedClassException.default"),
 				throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " ")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIUnsupportedClassException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIUnsupportedClassException.default"),
 				throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "));
 	}
 
@@ -288,10 +288,10 @@ public class GiAIUnsupportedClassException extends GiAIInvalidStateException imp
 		String methName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIUnsupportedClassException.default"),
+		super(String.format(Inz.s("giaicore.GiAIUnsupportedClassException.default"),
 				fieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " ")),
 				th);
-		this.localMessage = String.format(Inz.x("giailib.GiAIUnsupportedClassException.default"),
+		this.localMessage = String.format(Inz.x("giaicore.GiAIUnsupportedClassException.default"),
 				fieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "));
 	}
 
@@ -302,21 +302,21 @@ public class GiAIUnsupportedClassException extends GiAIInvalidStateException imp
 		Object argObj,
 		String argExpectedClasses)
 	{
-		super((argObj != null) ? String.format(Inz.s("giailib.GiAIUnsupportedClassException.objwithclasses"),
+		super((argObj != null) ? String.format(Inz.s("giaicore.GiAIUnsupportedClassException.objwithclasses"),
 					throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 					argObjName,
 					argObj.getClass().getName(),
 					argExpectedClasses)
-				: String.format(Inz.s("giailib.GiAIUnsupportedClassException.nullwithclasses"),
+				: String.format(Inz.s("giaicore.GiAIUnsupportedClassException.nullwithclasses"),
 					throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 					argObjName,
 					argExpectedClasses));
-		this.localMessage = (argObj != null) ? String.format(Inz.x("giailib.GiAIUnsupportedClassException.objwithclasses"),
+		this.localMessage = (argObj != null) ? String.format(Inz.x("giaicore.GiAIUnsupportedClassException.objwithclasses"),
 					throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 					argObjName,
 					argObj.getClass().getName(),
 					argExpectedClasses)
-				: String.format(Inz.x("giailib.GiAIUnsupportedClassException.nullwithclasses"),
+				: String.format(Inz.x("giaicore.GiAIUnsupportedClassException.nullwithclasses"),
 					throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 					argObjName,
 					argExpectedClasses);
@@ -330,22 +330,22 @@ public class GiAIUnsupportedClassException extends GiAIInvalidStateException imp
 		String argExpectedClasses,
 		Throwable th)
 	{
-		super((argObj != null) ? String.format(Inz.s("giailib.GiAIUnsupportedClassException.objwithclasses"),
+		super((argObj != null) ? String.format(Inz.s("giaicore.GiAIUnsupportedClassException.objwithclasses"),
 					throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 					argObjName,
 					argObj.getClass().getName(),
 					argExpectedClasses)
-				: String.format(Inz.s("giailib.GiAIUnsupportedClassException.nullwithclasses"),
+				: String.format(Inz.s("giaicore.GiAIUnsupportedClassException.nullwithclasses"),
 					throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 					argObjName,
 					argExpectedClasses),
 			th);
-		this.localMessage = (argObj != null) ? String.format(Inz.x("giailib.GiAIUnsupportedClassException.objwithclasses"),
+		this.localMessage = (argObj != null) ? String.format(Inz.x("giaicore.GiAIUnsupportedClassException.objwithclasses"),
 					throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 					argObjName,
 					argObj.getClass().getName(),
 					argExpectedClasses)
-				: String.format(Inz.x("giailib.GiAIUnsupportedClassException.nullwithclasses"),
+				: String.format(Inz.x("giaicore.GiAIUnsupportedClassException.nullwithclasses"),
 					throwingClass.getName() + (((methName != null) && !methName.isEmpty()) ? "." + methName + "() " : " "),
 					argObjName,
 					argExpectedClasses);

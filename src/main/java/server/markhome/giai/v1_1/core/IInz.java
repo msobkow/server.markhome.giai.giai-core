@@ -102,8 +102,8 @@ public interface IInz extends IGiAIAnyObj {
 		return(ref);
 	}
 
-//    public static final String IGiAILIB_INZ_PATH = "/server.markhome.giai/v3_1/giai-core/src/main/resources/inz/langs/giailib";
-    public static final String IGiAILIB_INZ_PATH = "resource://inz/langs/giailib";
+//    public static final String IGiAILIB_INZ_PATH = "/server.markhome.giai/v3_1/giai-core/src/main/resources/inz/langs/giaicore";
+    public static final String IGiAILIB_INZ_PATH = "resource://inz/langs/giaicore";
 
     /**
      * The default language code used when no specific language is set.

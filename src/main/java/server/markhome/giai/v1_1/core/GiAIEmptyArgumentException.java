@@ -196,11 +196,11 @@ public class GiAIEmptyArgumentException extends GiAIArgumentException implements
 		int argNo,
 		String argName)
 	{
-		super(String.format(Inz.s("giailib.GiAIEmptyArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIEmptyArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName),
-			String.format(Inz.x("giailib.GiAIEmptyArgumentException.TcmnArgMsg"),
+			String.format(Inz.x("giaicore.GiAIEmptyArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName));
@@ -213,11 +213,11 @@ public class GiAIEmptyArgumentException extends GiAIArgumentException implements
 		String argName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIEmptyArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIEmptyArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName),
-			String.format(Inz.x("giailib.GiAIEmptyArgumentException.TcmnArgMsg"),
+			String.format(Inz.x("giaicore.GiAIEmptyArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName),
@@ -231,11 +231,11 @@ public class GiAIEmptyArgumentException extends GiAIArgumentException implements
 		int argNo,
 		String argName)
 	{
-		super(String.format(Inz.s("giailib.GiAIEmptyArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIEmptyArgumentException.FldArgMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				argNo,
 				argName),
-			String.format(Inz.x("giailib.GiAIEmptyArgumentException.FldArgMsg"),
+			String.format(Inz.x("giaicore.GiAIEmptyArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName));
@@ -249,11 +249,11 @@ public class GiAIEmptyArgumentException extends GiAIArgumentException implements
 		String argName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIEmptyArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIEmptyArgumentException.FldArgMsg"),
 				enFieldName + ((methName != null && !methName.isEmpty()) ? "." + methName + "()"	: ""),
 				argNo,
 				argName),
-			String.format(Inz.x("giailib.GiAIEmptyArgumentException.FldArgMsg"),
+			String.format(Inz.x("giaicore.GiAIEmptyArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName),

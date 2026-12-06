@@ -402,9 +402,9 @@ public class GiAIInvalidArgumentException extends GiAIArgumentException implemen
 		Class<?> throwingClass,
 		String methName)
 	{
-		super(String.format(Inz.s("giailib.GiAIInvalidArgumentException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIInvalidArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
-			String.format(Inz.x("giailib.GiAIInvalidArgumentException.TcmnMsg"),
+			String.format(Inz.x("giaicore.GiAIInvalidArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")));
 	}
 
@@ -413,9 +413,9 @@ public class GiAIInvalidArgumentException extends GiAIArgumentException implemen
 		String methName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIInvalidArgumentException.TcmnMsg"),
+		super(String.format(Inz.s("giaicore.GiAIInvalidArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : "")),
-			String.format(Inz.x("giailib.GiAIInvalidArgumentException.TcmnMsg"),
+			String.format(Inz.x("giaicore.GiAIInvalidArgumentException.TcmnMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 			th);
 	}
@@ -426,11 +426,11 @@ public class GiAIInvalidArgumentException extends GiAIArgumentException implemen
 		int argNo,
 		String argName)
 	{
-		super(String.format(Inz.s("giailib.GiAIInvalidArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIInvalidArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName),
-			String.format(Inz.x("giailib.GiAIInvalidArgumentException.TcmnArgMsg"),
+			String.format(Inz.x("giaicore.GiAIInvalidArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName));
@@ -443,11 +443,11 @@ public class GiAIInvalidArgumentException extends GiAIArgumentException implemen
 		String argName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIInvalidArgumentException.TcmnArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIInvalidArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName),
-			String.format(Inz.x("giailib.GiAIInvalidArgumentException.TcmnArgMsg"),
+			String.format(Inz.x("giaicore.GiAIInvalidArgumentException.TcmnArgMsg"),
 				throwingClass.getName()	+ ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName),
@@ -459,9 +459,9 @@ public class GiAIInvalidArgumentException extends GiAIArgumentException implemen
 		String xFieldName,
 		String methName)
 	{
-		super(String.format(Inz.s("giailib.GiAIInvalidArgumentException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIInvalidArgumentException.FldMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : "")),
-			String.format(Inz.x("giailib.GiAIInvalidArgumentException.FldMsg"),
+			String.format(Inz.x("giaicore.GiAIInvalidArgumentException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")));
 	}
 
@@ -471,9 +471,9 @@ public class GiAIInvalidArgumentException extends GiAIArgumentException implemen
 		String methName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIInvalidArgumentException.FldMsg"),
+		super(String.format(Inz.s("giaicore.GiAIInvalidArgumentException.FldMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : "")),
-			String.format(Inz.x("giailib.GiAIInvalidArgumentException.FldMsg"),
+			String.format(Inz.x("giaicore.GiAIInvalidArgumentException.FldMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : "")),
 			th);
 	}
@@ -485,11 +485,11 @@ public class GiAIInvalidArgumentException extends GiAIArgumentException implemen
 		int argNo,
 		String argName)
 	{
-		super(String.format(Inz.s("giailib.GiAIInvalidArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIInvalidArgumentException.FldArgMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName),
-			String.format(Inz.x("giailib.GiAIInvalidArgumentException.FldArgMsg"),
+			String.format(Inz.x("giaicore.GiAIInvalidArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName));
@@ -503,11 +503,11 @@ public class GiAIInvalidArgumentException extends GiAIArgumentException implemen
 		String argName,
 		Throwable th)
 	{
-		super(String.format(Inz.s("giailib.GiAIInvalidArgumentException.FldArgMsg"),
+		super(String.format(Inz.s("giaicore.GiAIInvalidArgumentException.FldArgMsg"),
 				enFieldName + (((methName != null) && !methName.isEmpty()) ? "." + methName + "()" : ""),
 				argNo,
 				argName),
-			String.format(Inz.x("giailib.GiAIInvalidArgumentException.FldArgMsg"),
+			String.format(Inz.x("giaicore.GiAIInvalidArgumentException.FldArgMsg"),
 				((xFieldName != null && !xFieldName.isEmpty()) ? xFieldName : enFieldName) + ((methName != null && !methName.isEmpty()) ? ("." + methName + "()") : ""),
 				argNo,
 				argName),

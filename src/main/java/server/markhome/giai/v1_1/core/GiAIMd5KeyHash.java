@@ -83,7 +83,7 @@ import java.util.Set;
  * @author msobkow
  */
 @JSObject
-public class GiAIMd5KeyHash extends GiAIAnyObj implements IGiAIMd5KeyHash {
+public class GiAIMd5KeyHash implements IGiAIMd5KeyHash {
 
   @JSProperty
   protected byte[] bytes;
