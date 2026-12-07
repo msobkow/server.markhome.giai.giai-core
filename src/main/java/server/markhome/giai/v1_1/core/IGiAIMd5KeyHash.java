@@ -114,7 +114,7 @@ public interface IGiAIMd5KeyHash extends IGiAIKeyHashBase {
 
 	/**
 	 *	IGiAIMd5KeyHash getInstance()
-	 *		Get an instance that provides the service method implementations.
+	 *		Get an instance that provides the service method implementations. I believe it is the JPA layer that mandates defining a class static default consttructor method, but I've seen this signature for literal decades of Java coding, so I consider it a "necessary thing" even though I'm not sure why it has to be static instead of a service method accessed via indirection. Perhaps something to do with the JVM's approach to Serialization and Deserialization? Their serializaers are class based; mine are instance/interface based.
 	 *
 	 *	@return IGiAIMd5KeyHash The instance implementation.
 	 */
@@ -204,7 +204,7 @@ public interface IGiAIMd5KeyHash extends IGiAIKeyHashBase {
 	 *	@return String The null value string.
 	 */
 	@JSExport
-	public String nullString() {
+	public static String nullString() {
 		return(NULL_STRING);
 	}
 
@@ -251,7 +251,7 @@ public interface IGiAIMd5KeyHash extends IGiAIKeyHashBase {
   	public static int compare(IGiAIMd5KeyHash a, IGiAIMd5KeyHash b) {
 		if(a != null) {
 			if(b != null) {
-				return(a.compare(b));
+				return(Arrays.compare(a.getBytes(), b.getBytes()));
 			}
 			else {
 				return(1);
@@ -274,14 +274,7 @@ public interface IGiAIMd5KeyHash extends IGiAIKeyHashBase {
 	 *	@return less than zero if this is less than B, greater than zero if this is greater than B, otherwise zero.
 	 */
 	@JSExport
-  	public int compare(IGiAIMd5KeyHash b) {
-		if(b != null) {
-			return(Arrays.compare(a.getBytes(), b.getBytes()));
-		}
-		else {
-			return(1);
-		}
-	}
+  	public int compare(IGiAIMd5KeyHash b);
 
 	/**
 	 *	int compareOrdered()
@@ -323,7 +316,7 @@ public interface IGiAIMd5KeyHash extends IGiAIKeyHashBase {
 	 *		Initialize the statics.
 	 */
 	@JSExport
-  	public static void initStatics();
+  	public void initStatics();
 
 	/**
 	 *	byte[] sbytesFromHex(s)
@@ -396,7 +389,7 @@ public interface IGiAIMd5KeyHash extends IGiAIKeyHashBase {
 			k.setBytes(a);
 		}
 		else {
-			throw IGiAINullArgumentException.getInstance(GiAIMd5KeyHash.class, "setBytes", 1, "k");
+			throw IGiAINullArgumentException.getInstance(IGiAIMd5KeyHash.class, "setBytes", 1, "k");
 		}
 	}
 
@@ -422,15 +415,15 @@ public interface IGiAIMd5KeyHash extends IGiAIKeyHashBase {
 	public static void setBytes(IGiAIMd5KeyHash k, byte[] a, int o, int l) {
 		if(k != null) {
 			if(o < 0) {
-				throw IGiAIArgumentUnderflowException.getInstance(GiAIMd5KeyHash.class, "setBytes", 2, "o", o, 0);
+				throw IGiAIArgumentUnderflowException.getInstance(IGiAIMd5KeyHash.class, "setBytes", 2, "o", o, 0);
 			}
 			if(l < 0) {
-				throw IGiAIArgumentUnderflowException.getInstance(GiAIMd5KeyHash.class, "setBytes", 3, "l", l, 0);
+				throw IGiAIArgumentUnderflowException.getInstance(IGiAIMd5KeyHash.class, "setBytes", 3, "l", l, 0);
 			}
 			k.setBytes(a, o, l);
 		}
 		else {
-			throw IGiAINullArgumentException.getInstance(GiAIMd5KeyHash.class, "setBytes", 1, "k");
+			throw IGiAINullArgumentException.getInstance(IGiAIMd5KeyHash.class, "setBytes", 1, "k");
 		}
 	}
 
@@ -443,20 +436,7 @@ public interface IGiAIMd5KeyHash extends IGiAIKeyHashBase {
 	 *	@param l The number of bytes to copy from array a
 	 */
 	@JSExport
-	public void setBytes(byte[] a, int o, int l) {
-		if(a == null) {
-			setNull();
-		}
-		else {
-			if(o < 0) {
-				throw IGiAIArgumentUnderflowException.getInstance(GiAIMd5KeyHash.class, "setBytes", 2, "o", o, 0);
-			}
-			if(l < 0) {
-				throw IGiAIArgumentUnderflowException.getInstance(GiAIMd5KeyHash.class, "setBytes", 3, "l", l, 0);
-			}
-			bytes = Arrays.clone(a, o, l);
-		}
-	}
+	public void setBytes(byte[] a, int o, int l);
 
 	/**
 	 *	boolean isNull(k)

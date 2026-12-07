@@ -87,7 +87,8 @@ import java.util.Comparator;
  *	@since 2026
  *	@author Mark Sobkow (mark.sobkow@gmail.com)
  */
-public interface IGiAIKeyHashBase {
+@JSObject
+public interface IGiAIKeyHashBase extends IGiAIAnyObj {
 
 	/**
 	 *	The service singleton has to be thread-safe.
@@ -196,19 +197,19 @@ public interface IGiAIKeyHashBase {
 	public final static int RANDBYTES_INDEX = HEADER_BYTES;
 
 	/**
-	 *	Only 8 random bytes are used currently.
-	 */
-	@JSProperty
-	public final static int RANDBYTES_LENGTH = WANT_TOTAL_BYTES - RANDBYTES_INDEX;
-
-	/**
-	 *	The total number of bytes is the number of bytes we decided we wanted.
+	 *	The number of bytes is calculated on the presumption that a little more hash data (the header) is better than just a random buffer the same size as the target hash value. So all hash keys WANT_TOTAL_BYTES for generating the hash key values.
 	 */	
 	@JSProperty
 	public final static int TOTAL_BYTES = WANT_TOTAL_BYTES;
 
 	/**
-	 *	We use the number of runtimer processors times an SMP scaling factor of 2 as the maximum number of running concurrent threads/digests required.
+	 *	The difference between the header and the total bytes we want is the number of random bytes desired.
+	 */
+	@JSProperty
+	public final static int RANDBYTES_LENGTH = WANT_TOTAL_BYTES - RANDBYTES_INDEX;
+
+	/**
+	 *	We use the number of runtimer processors times an SMP scaling factor of 2 as the maximum number of running concurrent threads/digests required. If this ever turns out to be a bad assumption, I hope to see a new method added to the Thread class/interface to tell the code how many threads there are per processor in reality. I could see there being distinctions made between classes of thread, too, especially when trying to define a multi-vendor cluster of service nodes, each running hardware tuned to specific tasks. But Intel and AMD and ARM all use 2 right now...
 	 */
 	@JSProperty
 	public final static int CONCURRENT_DIGESTS = Runtime.getRuntime().availableProcessors() * 2;
@@ -220,9 +221,7 @@ public interface IGiAIKeyHashBase {
 	 *	@return IGiAIKeyHashBase The instance implementation.
 	 */
 	@JSExport
-	public static IGiAIKeyHashBase getInstance() {
-		return(new GiAIKeyHashBase());
-	}
+	public IGiAIKeyHashBase getInstance();
 
 	/**
 	 *	String nullString()

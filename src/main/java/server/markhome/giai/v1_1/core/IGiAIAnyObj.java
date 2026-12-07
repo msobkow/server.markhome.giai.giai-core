@@ -96,10 +96,9 @@ public interface IGiAIAnyObj {
 		IGiAIAnyObj ref = ((IGiAIAnyObj)(singleton.get()));
 		if (ref == null) {
 			ref = new GiAIAnyObj();
-			singleton.set(null, ref);
-			ref = ((IGiAIAnyObj)(singleton.get()));
+			ref = ((IGiAIAnyObj)(singleton.set(null, ref)));
 		}
-		return((IGiAIAnyObj)ref);
+		return(ref);
 	}
 
 	/**
@@ -112,23 +111,25 @@ public interface IGiAIAnyObj {
 		IGiAIAnyObj ref = ((IGiAIAnyObj)(singleton.get()));
 		if (ref == null) {
 			ref = new GiAIAnyObj(initObj);
-			singleton.set(null, ref);
-			ref = ((IGiAIAnyObj)(singleton.get()));
+			ref = ((IGiAIAnyObj)(singleton.set(null, ref)));
 		}
-		return((IGiAIAnyObj)ref);
+		return(ref);
 	}
 
 	@JSProperty
-	public static final long NullOid = 0xc;
+	public static final long NullOid = 0x40000000;
+
+	@JSProperty
+	public static final long NotNullOid = 0x50000000;
 
 	@JSProperty
 	public static final long Null = 0x0;
 
 	@JSProperty
-	public static final long NotNull = 0xc;
+	public static final long NotNull = 0x1;
 
 	@JSProperty
-	public static final long MaskNull = 0xc;
+	public static final long MaskNull = 0x1;
 
 	/**
 	 *	Does this Oid indicate a Null value?
@@ -155,115 +156,10 @@ public interface IGiAIAnyObj {
 	}
 
 	@JSProperty
-	public static final long RequiredOid = 0xa;
+	public static final long UnknownOid = 0x60000000;
 
 	@JSProperty
-    public static final long Optional = 0x0;
-
-	@JSProperty
-	public static final long Required = 0xa;
-
-	@JSProperty
-	public static final long MaskRequired = 0xa;
-
-	/**
-	 *	Does this Oid indicate a Required value?
-	 *
-	 *	@param value
-	 *
-	 *	@return True if the Oid indicates a Required value, otherwise false.
-	 */
-	@JSExport
-	public static boolean isRequired(long value) {
-		return((value & MaskRequired) == Required);
-	}
-
-	/**
-	 *	Does this Oid indicate an Optional value?
-	 *
-	 *	@param value
-	 *
-	 *	@return True if the Oid indicates an Optional value, otherwise false.
-	 */
-	@JSExport
-	public static boolean isOptional(long value) {
-		return((value & MaskRequired) == Optional);
-	}
-
-	@JSProperty
-	public static final long ModifiableOid = 0x8;
-
-	@JSProperty
-	public static final long ReadOnly = 0x0;
-
-	@JSProperty
-    public static final long Modifiable = 0x8;
-
-	@JSProperty
-	public static final long MaskModifiable = 0x8;
-
-	/**
-	 *	Does this Oid indicate a Modifiable value?
-	 *
-	 *	@param value
-	 *
-	 *	@return True if the Oid indicates a Modifiable value, otherwise false.
-	 */
-	@JSExport
-	public static boolean isModifiable(long value) {
-		return((value & MaskModifiable) == Modifiable);
-	}
-
-	/**
-	 *	Does this Oid indicate a Read Only value?
-	 *
-	 *	@param value
-	 *
-	 *	@return True if the Oid indicates a Read Only value, otherwise false.
-	 */
-	@JSExport
-	public static boolean isReadOnly(long value) {
-		return((value & MaskModifiable) == ReadOnly);
-	}
-
-	@JSProperty
-	public static final long StaticOid = 0x4;
-
-	@JSProperty
-    public static final long Virtual = 0x0;
-
-	@JSProperty
-	public static final long Static = 0x4;
-
-	@JSProperty
-	public static final long MaskStatic = 0x4;
-
-	/**
-	 *	Does this Oid indicate a Static value? Static values are usually implemented a singletons. Static values are never virtual because they can't be dereferenced from an instance that would support operator/method overloading.
-	 *
-	 *	@param value
-	 *
-	 *	@return True if the Oid indicates a Static value, otherwise false.
-	 */
-	@JSExport
-	public static boolean isStatic(long value) {
-		return((value & MaskStatic) == Static);
-	}
-
-	/**
-	 *	Does this Oid indicate a Virtual value?  Virtual values are usually implemented as object properties. A virtual value implies dynamic sizing for arrays as well.
-	 *
-	 *	@param value
-	 *
-	 *	@return True if the Oid indicates a Virtual value, otherwise false.
-	 */
-	@JSExport
-	public static boolean isVirtual(long value) {
-		return((value & MaskStatic) == Virtual);
-	}
-
-	@JSProperty
-	public static final long UnknownOid = 0x2;
+	public static final long KnownOid = 0x70000000;
 
 	@JSProperty
 	public static final long Unknown = 0x0;
@@ -299,13 +195,136 @@ public interface IGiAIAnyObj {
 	}
 
 	@JSProperty
-	public static final long PKeyOid = 0x1;
+	public static final long StaticOid = 0x80000000;
 
 	@JSProperty
-	public static final long IsPKey = 0x1;
+	public static final long VirtualOid = 0x90000000;
 
 	@JSProperty
-	public static final long MaskPKey = 0x1;
+    public static final long IsVirtual = 0x0;
+
+	@JSProperty
+	public static final long IsStatic = 0x4;
+
+	@JSProperty
+	public static final long MaskStatic = 0x4;
+
+	/**
+	 *	Does this Oid indicate a Static value? Static values are usually implemented a singletons. Static values are never virtual because they can't be dereferenced from an instance that would support operator/method overloading.
+	 *
+	 *	@param value
+	 *
+	 *	@return True if the Oid indicates a Static value, otherwise false.
+	 */
+	@JSExport
+	public static boolean isStatic(long value) {
+		return((value & MaskStatic) == IsStatic);
+	}
+
+	/**
+	 *	Does this Oid indicate a Virtual value?  Virtual values are usually implemented as object properties. A virtual value implies dynamic sizing for arrays as well.
+	 *
+	 *	@param value
+	 *
+	 *	@return True if the Oid indicates a Virtual value, otherwise false.
+	 */
+	@JSExport
+	public static boolean isVirtual(long value) {
+		return((value & MaskStatic) == IsVirtual);
+	}
+
+	@JSProperty
+	public static final long IsModifiableOid = 0xa0000000;
+
+	@JSProperty
+	public static final long IsReadOnlyOid = 0xb0000000;
+
+	@JSProperty
+	public static final long IsReadOnly = 0x0;
+
+	@JSProperty
+    public static final long IsModifiable = 0x8;
+
+	@JSProperty
+	public static final long MaskIsModifiable = 0x8;
+
+	/**
+	 *	Does this Oid indicate a Modifiable value?
+	 *
+	 *	@param value
+	 *
+	 *	@return True if the Oid indicates a Modifiable value, otherwise false.
+	 */
+	@JSExport
+	public static boolean isModifiable(long value) {
+		return((value & MaskIsModifiable) == IsModifiable);
+	}
+
+	/**
+	 *	Does this Oid indicate a Read Only value?
+	 *
+	 *	@param value
+	 *
+	 *	@return True if the Oid indicates a Read Only value, otherwise false.
+	 */
+	@JSExport
+	public static boolean isReadOnly(long value) {
+		return((value & MaskIsModifiable) == IsReadOnly);
+	}
+
+	@JSProperty
+	public static final long IsRequiredOid = 0xc0000000;
+
+	@JSProperty
+	public static final long IsOptionalOid = 0xd0000000;
+
+	@JSProperty
+    public static final long IsOptional = 0x00;
+
+	@JSProperty
+	public static final long IsRequired = 0x10;
+
+	@JSProperty
+	public static final long MaskIsRequired = 0x10;
+
+	/**
+	 *	Does this Oid indicate a Required value?
+	 *
+	 *	@param value
+	 *
+	 *	@return True if the Oid indicates a Required value, otherwise false.
+	 */
+	@JSExport
+	public static boolean isRequired(long value) {
+		return((value & MaskIsRequired) == IsRequired);
+	}
+
+	/**
+	 *	Does this Oid indicate an Optional value?
+	 *
+	 *	@param value
+	 *
+	 *	@return True if the Oid indicates an Optional value, otherwise false.
+	 */
+	@JSExport
+	public static boolean isOptional(long value) {
+		return((value & MaskIsRequired) == IsOptional);
+	}
+
+	@JSProperty
+	public static final long PKeyOid = 0xe0000000;
+
+	@JSProperty
+	public static final long DataOid = 0xf0000000;
+
+	@JSProperty
+	public static final long IsData = 0x00;
+
+	@JSProperty
+	public static final long IsPKey = 0x20;
+
+	@JSProperty
+	public static final long MaskPKey = 0x20;
 
 	/**
 	 *	Does this Oid indicate a Primary Key value? Primary Key values are essential to the operation of the code.
@@ -328,17 +347,62 @@ public interface IGiAIAnyObj {
 	 */
 	@JSExport
 	public static boolean isData(long value) {
-		return((value & MaskPKey) == 0x0);
+		return((value & MaskPKey) == IsData);
 	}
 
 	@JSProperty
-	public static final long HistoricalOid = 0x0e;
+	public static final long RecordOid = 0x100000000;
 
 	@JSProperty
-	public static final long IsHistorical = 0x0e;
+	public static final long KeyOid = 0x200000000;
 
 	@JSProperty
-	public static final long MaskHistorical = 0x0e;
+	public static final long IsKey = 0x00;
+
+	@JSProperty
+	public static final long IsRecord = 0x40;
+
+	@JSProperty
+	public static final long MaskRecord = 0x40;
+
+	/**
+	 *	Does this Oid indicate a Record value? Record values are essential to the operation of the code.
+	 *
+	 *	@param value
+	 *
+	 *	@return True if the Oid indicates a Record value, otherwise false.
+	 */
+	@JSExport
+	public static boolean isRecord(long value) {
+		return((value & MaskRecord) == IsRecord);
+	}
+
+	/**
+	 *	Does this Oid indicate a Key value?  Any value which isn't the primary key or the record itself must be key, whether unique or duplicates allowed to be determined.
+	 *
+	 *	@param value
+	 *
+	 *	@return True if the Oid indicates a Key value, otherwise false.
+	 */
+	@JSExport
+	public static boolean isKey(long value) {
+		return((value & MaskRecord) == IsKey);
+	}
+
+	@JSProperty
+	public static final long HistoricalOid = 0x300000000;
+
+	@JSProperty
+	public static final long CurrentOid = 0x400000000;
+
+	@JSProperty
+	public static final long IsCurrent = 0x00;
+
+	@JSProperty
+	public static final long IsHistorical = 0x80;
+
+	@JSProperty
+	public static final long MaskHistorical = 0x80;
 
 	/**
 	 *	Does this Oid indicate a Historical value? Historical values are essential for restoring prior versions of modifiable data.
@@ -361,83 +425,26 @@ public interface IGiAIAnyObj {
 	 */
 	@JSExport
 	public static boolean isCurrent(long value) {
-		return((value & MaskHistorical) == 0x0);
+		return((value & MaskHistorical) == IsCurrent);
 	}
 
 	@JSProperty
-	public static final long RecordOid = 0x0c;
+	public static final long SentOid = 0x500000000;
 
 	@JSProperty
-	public static final long IsRecord = 0x0c;
+	public static final long ReceivedOid = 0x600000000;
 
 	@JSProperty
-	public static final long MaskRecord = 0x0c;
-
-	/**
-	 *	Does this Oid indicate a Record value? Records are essential to the operation of the code.
-	 *
-	 *	@param value
-	 *
-	 *	@return True if the Oid indicates a Record value, otherwise false.
-	 */
-	@JSExport
-	public static boolean isRecord(long value) {
-		return((value & MaskRecord) == IsRecord);
-	}
-
-	/**
-	 *	Does this Oid indicate something other than a Record?  All values are either Records or they are not.
-	 *
-	 *	@param value
-	 *
-	 *	@return True if the Oid does not indicate a Record value, otherwise false.
-	 */
-	@JSExport
-	public static boolean isNotRecord(long value) {
-		return((value & MaskRecord) == 0x0);
-	}
+	public static final long SentOid = 0x0100;
 
 	@JSProperty
-	public static final long KeyOid = 0x08;
+	public static final long IsSentObject = 0x100;
 
 	@JSProperty
-	public static final long IsKey = 0x08;
+	public static final long IsReceivedObject = 0x00;
 
 	@JSProperty
-	public static final long MaskKey = 0x08;
-
-	/**
-	 *	Does this Oid indicate a Key value? Key values are imporant for improving the performance of code.
-	 *
-	 *	@param value
-	 *
-	 *	@return True if the Oid indicates a Key value, otherwise false.
-	 */
-	@JSExport
-	public static boolean isKey(long value) {
-		return((value & MaskKey) == IsKey);
-	}
-
-	/**
-	 *	Does this Oid indicate a non-Key value?  Any value is either part of a key or it is not.
-	 *
-	 *	@param value
-	 *
-	 *	@return True if the Oid indicates a non-Key value, otherwise false.
-	 */
-	@JSExport
-	public static boolean isNotKey(long value) {
-		return((value & MaskKey) == 0x0);
-	}
-
-	@JSProperty
-	public static final long SentOid = 0x04;
-
-	@JSProperty
-	public static final long IsSentObject = 0x04;
-
-	@JSProperty
-	public static final long MaskSentObject = 0x04;
+	public static final long MaskSentObject = 0x100;
 
 	/**
 	 *	Does this Oid indicate a Sent value? All communications are presumed to be bi-directional with a response received for every request sent.
@@ -460,17 +467,26 @@ public interface IGiAIAnyObj {
 	 */
 	@JSExport
 	public static boolean wasReceived(long value) {
-		return((value & MaskSentObject) == 0x0);
+		return((value & MaskSentObject) == IsReceivedObject);
 	}
 
 	@JSProperty
-	public static final long VisibleOid = 0x02;
+	public static final long VisibleOid = 0x700000000;
 
 	@JSProperty
-	public static final long IsVisible = 0x02;
+	public static final long InvisibleOid = 0x800000000;
 
 	@JSProperty
-	public static final long MaskVisible = 0x02;
+	public static final long VisibleOid = 0x200;
+
+	@JSProperty
+	public static final long IsVisible = 0x200;
+
+	@JSProperty
+	public static final long IsInvisible = 0x000;
+
+	@JSProperty
+	public static final long MaskVisible = 0x200;
 
 	/**
 	 *	Does this Oid indicate a Visible value? Visible values can be presented to the user, though user preferences might hide the value.
@@ -497,13 +513,28 @@ public interface IGiAIAnyObj {
 	}
 
 	@JSProperty
-	public static final long InstanceOid = 0x01;
+	public static final long InstanceOid = 0x900000000;
 
 	@JSProperty
-	public static final long IsInstance = 0x01;
+	public static final long ArrayOid = 0xa00000000;
 
 	@JSProperty
-	public static final long MaskInstance = 0x01;
+	public static final long IsInstance = 0x400;
+
+	@JSProperty
+	public static final long IsArray = 0x000;
+
+	@JSProperty
+	public static final long MaskInstance = 0x400;
+
+	@JSProperty
+	public static final long ReservedFlag = 0x800;
+
+	@JSProperty
+	public static final long ReservedOid1ForFlag = 0xb00000000;
+
+	@JSProperty
+	public static final long ReservedOid2ForFlag = 0xc00000000;
 
 	/**
 	 *	Does this Oid indicate an Instance value? Instance values are usually from a data object or buffer.
@@ -530,136 +561,136 @@ public interface IGiAIAnyObj {
 	}
 
 	@JSProperty
-	public final static long FlagMask		= 0x7f00000000000000L;
+	public final static long FlagMask		= 0x0000000000000fffL;
 
 	@JSProperty
-	public final static long SchemaIdMask	= 0x00ffff0000000000L;
+	public final static long SchemaIdMask	= 0x7fff000000000000L;
 
 	@JSProperty
-	public final static long OidMask		= 0x000000ffffff0000L;
+	public final static long IndexMask		= 0x000000003ffff000L;
 
 	@JSProperty
-	public final static long IndexMask		= 0x000000000000ffffL;
+	public final static long OidMask		= 0x0000ffffc000ffffL;
 
 	@JSProperty
-	public final static long MtReferenceBaseOid = 0x010000L;
+	public final static long MtReferenceBaseOid = 0x400000000L;
 
 	@JSProperty
-	public final static long MtReferenceBaseArrayOid = MtReferenceBaseOid | ArrayOid;
+	public final static long MtReferenceBaseArrayOid = MtReferenceBaseOid | IsArray;
 
 	@JSProperty
-	public final static long MtReferenceBaseVArrayOid = MtReferenceBaseOid | ArrayOid | InstanceOid;
+	public final static long MtReferenceBaseVArrayOid = MtReferenceBaseOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long AnyObjOid = 0x020000L;
+	public final static long AnyObjOid = 0x800000000L;
 
 	@JSProperty
-	public final static long AnyObjArrayOid = AnyObjOid | ArrayOid;
+	public final static long AnyObjArrayOid = AnyObjOid | IsArray;
 
 	@JSProperty
-	public final static long AnyObjVArrayOid = AnyObjOid | ArrayOid | InstanceOid;
+	public final static long AnyObjVArrayOid = AnyObjOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long LibEntryOid = 0x030000L;
+	public final static long LibEntryOid = 0xc00000000L;
 
 	@JSProperty
-	public final static long LibEntryArrayOid = LibEntryOid | ArrayOid;
+	public final static long LibEntryArrayOid = LibEntryOid | IsArray;
 
 	@JSProperty
-	public final static long LibEntryVArrayOid = LibEntryOid | ArrayOid | InstanceOid;
+	public final static long LibEntryVArrayOid = LibEntryOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long BlobOid = 0x040000L;
+	public final static long BlobOid = 0x1000000000L;
 
 	@JSProperty
-	public final static long BlobArrayOid = BlobOid | ArrayOid;
+	public final static long BlobArrayOid = BlobOid | IsArray;
 
 	@JSProperty
-	public final static long BlobVArrayOid = BlobOid | ArrayOid | InstanceOid;
+	public final static long BlobVArrayOid = BlobOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long BooleanOid = 0x050000L;
+	public final static long BooleanOid = 0x1400000000L;
 
 	@JSProperty
-	public final static long BooleanArrayOid = BooleanOid | ArrayOid;
+	public final static long BooleanArrayOid = BooleanOid | IsArray;
 
 	@JSProperty
-	public final static long BooleanVArrayOid = BooleanOid | ArrayOid | InstanceOid;
+	public final static long BooleanVArrayOid = BooleanOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long CharOid = 0x060000L;
+	public final static long CharOid = 0x1800000000L;
 
 	@JSProperty
-	public final static long CharArrayOid = CharOid | ArrayOid;
+	public final static long CharArrayOid = CharOid | IsArray;
 
 	@JSProperty
-	public final static long CharVArrayOid = CharOid | ArrayOid | InstanceOid;
+	public final static long CharVArrayOid = CharOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Utf8CharOid = 0x070000L;
+	public final static long Utf8CharOid = 0x1c00000000L;
 
 	@JSProperty
-	public final static long Utf8CharArrayOid = Utf8CharOid | ArrayOid;
+	public final static long Utf8CharArrayOid = Utf8CharOid | IsArray;
 
 	@JSProperty
-	public final static long Utf8CharVArrayOid = Utf8CharOid | ArrayOid | InstanceOid;
+	public final static long Utf8CharVArrayOid = Utf8CharOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Utf16CharOid = 0x080000L;
+	public final static long Utf16CharOid = 0x2000000000L;
 
 	@JSProperty
-	public final static long Utf16CharArrayOid = Utf16CharOid | ArrayOid;
+	public final static long Utf16CharArrayOid = Utf16CharOid | IsArray;
 
 	@JSProperty
-	public final static long Utf16CharVArrayOid = Utf16CharOid | ArrayOid | InstanceOid;
+	public final static long Utf16CharVArrayOid = Utf16CharOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Utf32CharOid = 0x090000L;
+	public final static long Utf32CharOid = 0x2400000000L;
 
 	@JSProperty
-	public final static long Utf32CharArrayOid = Utf32CharOid | ArrayOid;
+	public final static long Utf32CharArrayOid = Utf32CharOid | IsArray;
 
 	@JSProperty
-	public final static long Utf32CharVArrayOid = Utf32CharOid | ArrayOid | InstanceOid;
+	public final static long Utf32CharVArrayOid = Utf32CharOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Int8Oid = 0x0a0000L;
+	public final static long Int8Oid = 0x2800000000L;
 
 	@JSProperty
-	public final static long Int8ArrayOid = Int8Oid | ArrayOid;
+	public final static long Int8ArrayOid = Int8Oid | IsArray;
 
 	@JSProperty
-	public final static long Int8VArrayOid = Int8Oid | ArrayOid | InstanceOid;
+	public final static long Int8VArrayOid = Int8Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Int16Oid = 0x0b0000L;
+	public final static long Int16Oid = 0x2c00000000L;
 
 	@JSProperty
-	public final static long Int16ArrayOid = Int16Oid | ArrayOid;
+	public final static long Int16ArrayOid = Int16Oid | IsArray;
 
 	@JSProperty
-	public final static long Int16VArrayOid = Int16Oid | ArrayOid | InstanceOid;
+	public final static long Int16VArrayOid = Int16Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Int32Oid = 0x0c0000L;
+	public final static long Int32Oid = 0x3000000000L;
 
 	@JSProperty
-	public final static long Int32ArrayOid = Int32Oid | ArrayOid;
+	public final static long Int32ArrayOid = Int32Oid | IsArray;
 
 	@JSProperty
-	public final static long Int32VArrayOid = Int32Oid | ArrayOid | InstanceOid;
+	public final static long Int32VArrayOid = Int32Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Int64Oid = 0x0d0000L;
+	public final static long Int64Oid = 0x3400000000L;
 
 	@JSProperty
-	public final static long Int64ArrayOid = Int64Oid | ArrayOid;
+	public final static long Int64ArrayOid = Int64Oid | IsArray;
 
 	@JSProperty
-	public final static long Int64VArrayOid = Int64Oid | ArrayOid | InstanceOid;
+	public final static long Int64VArrayOid = Int64Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long ByteOid = Int8Oid;
+	public final static long ByteOid = 0x3800000000L;
 
 	@JSProperty
 	public final static long ByteArrayOid = Int8ArrayOid;
@@ -695,802 +726,802 @@ public interface IGiAIAnyObj {
 	public final static long LongVArrayOid = Int64VArrayOid;
 
 	@JSProperty
-	public final static long FloatOid = 0x0e0000L;
+	public final static long FloatOid = 0x3c00000000L;
 
 	@JSProperty
-	public final static long FloatArrayOid = FloatOid | ArrayOid;
+	public final static long FloatArrayOid = FloatOid | IsArray;
 
 	@JSProperty
-	public final static long FloatVArrayOid = FloatOid | ArrayOid | InstanceOid;
+	public final static long FloatVArrayOid = FloatOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long DoubleOid = 0x0f0000L;
+	public final static long DoubleOid = 0x4000000000L;
 
 	@JSProperty
-	public final static long DoubleArrayOid = DoubleOid | ArrayOid;
+	public final static long DoubleArrayOid = DoubleOid | IsArray;
 
 	@JSProperty
-	public final static long DoubleVArrayOid = DoubleOid | ArrayOid | InstanceOid;
+	public final static long DoubleVArrayOid = DoubleOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long NumberOid = 0x100000L;
+	public final static long NumberOid = 0x4400000000L;
 
 	@JSProperty
-	public final static long NumberArrayOid = NumberOid | ArrayOid;
+	public final static long NumberArrayOid = NumberOid | IsArray;
 
 	@JSProperty
-	public final static long NumberVArrayOid = NumberOid | ArrayOid | InstanceOid;
+	public final static long NumberVArrayOid = NumberOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long NmTokenOid = 0x110000L;
+	public final static long NmTokenOid = 0x4800000000L;
 
 	@JSProperty
-	public final static long NmTokenArrayOid = NmTokenOid | ArrayOid;
+	public final static long NmTokenArrayOid = NmTokenOid | IsArray;
 
 	@JSProperty
-	public final static long NmTokenVArrayOid = NmTokenOid | ArrayOid | InstanceOid;
+	public final static long NmTokenVArrayOid = NmTokenOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long NmTokensOid = 0x120000L;
+	public final static long NmTokensOid = 0x4c00000000L;
 
 	@JSProperty
-	public final static long NmTokensArrayOid = NmTokensOid | ArrayOid;
+	public final static long NmTokensArrayOid = NmTokensOid | IsArray;
 
 	@JSProperty
-	public final static long NmTokensVArrayOid = NmTokensOid | ArrayOid | InstanceOid;
+	public final static long NmTokensVArrayOid = NmTokensOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long LocalDateOid = 0x130000L;
+	public final static long LocalDateOid = 0x5000000000L;
 
 	@JSProperty
-	public final static long LocalDateArrayOid = LocalDateOid | ArrayOid;
+	public final static long LocalDateArrayOid = LocalDateOid | IsArray;
 
 	@JSProperty
-	public final static long LocalDateVArrayOid = LocalDateOid | ArrayOid | InstanceOid;
+	public final static long LocalDateVArrayOid = LocalDateOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long LocalTimeOid = 0x140000L;
+	public final static long LocalTimeOid = 0x5400000000L;
 
 	@JSProperty
-	public final static long LocalTimeArrayOid = LocalTimeOid | ArrayOid;
+	public final static long LocalTimeArrayOid = LocalTimeOid | IsArray;
 
 	@JSProperty
-	public final static long LocalTimeVArrayOid = LocalTimeOid | ArrayOid | InstanceOid;
+	public final static long LocalTimeVArrayOid = LocalTimeOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long LocalDateTimeOid = 0x150000L;
+	public final static long LocalDateTimeOid = 0x5800000000L;
 
 	@JSProperty
-	public final static long LocalDateTimeArrayOid = LocalDateTimeOid | ArrayOid;
+	public final static long LocalDateTimeArrayOid = LocalDateTimeOid | IsArray;
 
 	@JSProperty
-	public final static long LocalDateTimeVArrayOid = LocalDateTimeOid | ArrayOid | InstanceOid;
+	public final static long LocalDateTimeVArrayOid = LocalDateTimeOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long TzDateOid = 0x160000L;
+	public final static long TzDateOid = 0x5c00000000L;
 
 	@JSProperty
-	public final static long TzDateArrayOid = TzDateOid | ArrayOid;
+	public final static long TzDateArrayOid = TzDateOid | IsArray;
 
 	@JSProperty
-	public final static long TzDateVArrayOid = TzDateOid | ArrayOid | InstanceOid;
+	public final static long TzDateVArrayOid = TzDateOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long TzDateTimeOid = 0x170000L;
+	public final static long TzDateTimeOid = 0x6000000000L;
 
 	@JSProperty
-	public final static long TzDateTimeArrayOid = TzDateTimeOid | ArrayOid;
+	public final static long TzDateTimeArrayOid = TzDateTimeOid | IsArray;
 
 	@JSProperty
-	public final static long TzDateTimeVArrayOid = TzDateTimeOid | ArrayOid | InstanceOid;
+	public final static long TzDateTimeVArrayOid = TzDateTimeOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long TzTimeOid = 0x180000L;
+	public final static long TzTimeOid = 0x6400000000L;
 
 	@JSProperty
-	public final static long TzTimeArrayOid = TzTimeOid | ArrayOid;
+	public final static long TzTimeArrayOid = TzTimeOid | IsArray;
 
 	@JSProperty
-	public final static long TzTimeVArrayOid = TzTimeOid | ArrayOid | InstanceOid;
+	public final static long TzTimeVArrayOid = TzTimeOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long StringOid = 0x190000L;
+	public final static long StringOid = 0x6800000000L;
 
 	@JSProperty
-	public final static long StringArrayOid = StringOid | ArrayOid;
+	public final static long StringArrayOid = StringOid | IsArray;
 
 	@JSProperty
-	public final static long StringVArrayOid = StringOid | ArrayOid | InstanceOid;
+	public final static long StringVArrayOid = StringOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long TokenOid = 0x1a0000L;
+	public final static long TokenOid = 0x6c00000000L;
 
 	@JSProperty
-	public final static long TokenArrayOid = TokenOid | ArrayOid;
+	public final static long TokenArrayOid = TokenOid | IsArray;
 
 	@JSProperty
-	public final static long TokenVArrayOid = TokenOid | ArrayOid | InstanceOid;
+	public final static long TokenVArrayOid = TokenOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long TokensOid = 0x1b0000L;
+	public final static long TokensOid = 0x7000000000L;
 
 	@JSProperty
-	public final static long TokensArrayOid = TokensOid | ArrayOid;
+	public final static long TokensArrayOid = TokensOid | IsArray;
 
 	@JSProperty
-	public final static long TokensVArrayOid = TokensOid | ArrayOid | InstanceOid;
+	public final static long TokensVArrayOid = TokensOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Md5KeyHashOid = 0x1d0000L;
+	public final static long Md5KeyHashOid = 0x7400000000L;
 
 	@JSProperty
-	public final static long Md5KeyHashArrayOid = Md5KeyHashOid | ArrayOid;
+	public final static long Md5KeyHashArrayOid = Md5KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long Md5KeyHashVArrayOid = Md5KeyHashOid | ArrayOid | InstanceOid;
+	public final static long Md5KeyHashVArrayOid = Md5KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Sha224KeyHashOid = 0x1d0000L;
+	public final static long Sha224KeyHashOid = 0x7800000000L;
 
 	@JSProperty
-	public final static long Sha224KeyHashArrayOid = Sha224KeyHashOid | ArrayOid;
+	public final static long Sha224KeyHashArrayOid = Sha224KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long Sha224KeyHashVArrayOid = Sha224KeyHashOid | ArrayOid | InstanceOid;
+	public final static long Sha224KeyHashVArrayOid = Sha224KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Sha256KeyHashOid = 0x1e0000L;
+	public final static long Sha256KeyHashOid = 0x7c00000000L;
 
 	@JSProperty
-	public final static long Sha256KeyHashArrayOid = Sha256KeyHashOid | ArrayOid;
+	public final static long Sha256KeyHashArrayOid = Sha256KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long Sha256KeyHashVArrayOid = Sha256KeyHashOid | ArrayOid | InstanceOid;
+	public final static long Sha256KeyHashVArrayOid = Sha256KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Sha384KeyHashOid = 0x1f0000L;
+	public final static long Sha384KeyHashOid = 0x8000000000L;
 
 	@JSProperty
-	public final static long Sha384KeyHashArrayOid = Sha384KeyHashOid | ArrayOid;
+	public final static long Sha384KeyHashArrayOid = Sha384KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long Sha384KeyHashVArrayOid = Sha384KeyHashOid | ArrayOid | InstanceOid;
+	public final static long Sha384KeyHashVArrayOid = Sha384KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Sha512KeyHashOid = 0x200000L;
+	public final static long Sha512KeyHashOid = 0x8400000000L;
 
 	@JSProperty
-	public final static long Sha512KeyHashArrayOid = Sha512KeyHashOid | ArrayOid;
+	public final static long Sha512KeyHashArrayOid = Sha512KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long Sha512KeyHashVArrayOid = Sha512KeyHashOid | ArrayOid | InstanceOid;
+	public final static long Sha512KeyHashVArrayOid = Sha512KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Sha3224KeyHashOid = 0x210000L;
+	public final static long Sha3224KeyHashOid = 0x8800000000L;
 
 	@JSProperty
-	public final static long Sha3224KeyHashArrayOid = Sha3224KeyHashOid | ArrayOid;
+	public final static long Sha3224KeyHashArrayOid = Sha3224KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long Sha3224KeyHashVArrayOid = Sha3224KeyHashOid | ArrayOid | InstanceOid;
+	public final static long Sha3224KeyHashVArrayOid = Sha3224KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Sha3256KeyHashOid = 0x220000L;
+	public final static long Sha3256KeyHashOid = 0x8c00000000L;
 
 	@JSProperty
-	public final static long Sha3256KeyHashArrayOid = Sha3256KeyHashOid | ArrayOid;
+	public final static long Sha3256KeyHashArrayOid = Sha3256KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long Sha3256KeyHashVArrayOid = Sha3256KeyHashOid | ArrayOid | InstanceOid;
+	public final static long Sha3256KeyHashVArrayOid = Sha3256KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Sha3384KeyHashOid = 0x230000L;
+	public final static long Sha3384KeyHashOid = 0x9000000000L;
 
 	@JSProperty
-	public final static long Sha3384KeyHashArrayOid = Sha3384KeyHashOid | ArrayOid;
+	public final static long Sha3384KeyHashArrayOid = Sha3384KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long Sha3384KeyHashVArrayOid = Sha3384KeyHashOid | ArrayOid | InstanceOid;
+	public final static long Sha3384KeyHashVArrayOid = Sha3384KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Sha3512KeyHashOid = 0x240000L;
+	public final static long Sha3512KeyHashOid = 0x9400000000L;
 
 	@JSProperty
-	public final static long Sha3512KeyHashArrayOid = Sha3512KeyHashOid | ArrayOid;
+	public final static long Sha3512KeyHashArrayOid = Sha3512KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long Sha3512KeyHashVArrayOid = Sha3512KeyHashOid | ArrayOid | InstanceOid;
+	public final static long Sha3512KeyHashVArrayOid = Sha3512KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long EnumOid = 0x250000L;
+	public final static long EnumOid = 0x9800000000L;
 
 	@JSProperty
-	public final static long EnumArrayOid = EnumOid | ArrayOid;
+	public final static long EnumArrayOid = EnumOid | IsArray;
 
 	@JSProperty
-	public final static long EnumVArrayOid = EnumOid | ArrayOid | InstanceOid;
+	public final static long EnumVArrayOid = EnumOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Id8Oid = 0x260000L;
+	public final static long Id8Oid = 0x9c00000000L;
 
 	@JSProperty
-	public final static long Id8ArrayOid = Id8Oid | ArrayOid;
+	public final static long Id8ArrayOid = Id8Oid | IsArray;
 
 	@JSProperty
-	public final static long Id8VArrayOid = Id8Oid | ArrayOid | InstanceOid;
+	public final static long Id8VArrayOid = Id8Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Id16Oid = 0x270000L;
+	public final static long Id16Oid = 0xa000000000L;
 
 	@JSProperty
-	public final static long Id16ArrayOid = Id16Oid | ArrayOid;
+	public final static long Id16ArrayOid = Id16Oid | IsArray;
 
 	@JSProperty
-	public final static long Id16VArrayOid = Id16Oid | ArrayOid | InstanceOid;
+	public final static long Id16VArrayOid = Id16Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Id32Oid = 0x280000L;
+	public final static long Id32Oid = 0xa400000000L;
 
 	@JSProperty
-	public final static long Id32ArrayOid = Id32Oid | ArrayOid;
+	public final static long Id32ArrayOid = Id32Oid | IsArray;
 
 	@JSProperty
-	public final static long Id32VArrayOid = Id32Oid | ArrayOid | InstanceOid;
+	public final static long Id32VArrayOid = Id32Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Id64Oid = 0x290000L;
+	public final static long Id64Oid = 0xa800000000L;
 
 	@JSProperty
-	public final static long Id64ArrayOid = Id64Oid | ArrayOid;
+	public final static long Id64ArrayOid = Id64Oid | IsArray;
 
 	@JSProperty
-	public final static long Id64VArrayOid = Id64Oid | ArrayOid | InstanceOid;
+	public final static long Id64VArrayOid = Id64Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long UInt8Oid = 0x2a0000L;
+	public final static long UInt8Oid = 0xac00000000L;
 
 	@JSProperty
-	public final static long UInt8ArrayOid = UInt8Oid | ArrayOid;
+	public final static long UInt8ArrayOid = UInt8Oid | IsArray;
 
 	@JSProperty
-	public final static long UInt8VArrayOid = UInt8Oid | ArrayOid | InstanceOid;
+	public final static long UInt8VArrayOid = UInt8Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long UInt16Oid = 0x2b0000L;
+	public final static long UInt16Oid = 0xb000000000L;
 
 	@JSProperty
-	public final static long UInt16ArrayOid = UInt16Oid | ArrayOid;
+	public final static long UInt16ArrayOid = UInt16Oid | IsArray;
 
 	@JSProperty
-	public final static long UInt16VArrayOid = UInt16Oid | ArrayOid | InstanceOid;
+	public final static long UInt16VArrayOid = UInt16Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long UInt32Oid = 0x2c0000L;
+	public final static long UInt32Oid = 0xb400000000L;
 
 	@JSProperty
-	public final static long UInt32ArrayOid = UInt32Oid | ArrayOid;
+	public final static long UInt32ArrayOid = UInt32Oid | IsArray;
 
 	@JSProperty
-	public final static long UInt32VArrayOid = UInt32Oid | ArrayOid | InstanceOid;
+	public final static long UInt32VArrayOid = UInt32Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long UInt64Oid = 0x2d0000L;
+	public final static long UInt64Oid = 0xb800000000L;
 
 	@JSProperty
-	public final static long UInt64ArrayOid = UInt64Oid | ArrayOid;
+	public final static long UInt64ArrayOid = UInt64Oid | IsArray;
 
 	@JSProperty
-	public final static long UInt64VArrayOid = UInt64Oid | ArrayOid | InstanceOid;
+	public final static long UInt64VArrayOid = UInt64Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long UuidOid = 0x2e0000L;
+	public final static long UuidOid = 0xbc00000000L;
 
 	@JSProperty
-	public final static long UuidArrayOid = UuidOid | ArrayOid;
+	public final static long UuidArrayOid = UuidOid | IsArray;
 
 	@JSProperty
-	public final static long UuidVArrayOid = UuidOid | ArrayOid | InstanceOid;
+	public final static long UuidVArrayOid = UuidOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long Uuid6Oid = 0x2f0000L;
+	public final static long Uuid6Oid = 0xc000000000L;
 
 	@JSProperty
-	public final static long Uuid6ArrayOid = Uuid6Oid | ArrayOid;
+	public final static long Uuid6ArrayOid = Uuid6Oid | IsArray;
 
 	@JSProperty
-	public final static long Uuid6VArrayOid = Uuid6Oid | ArrayOid | InstanceOid;
+	public final static long Uuid6VArrayOid = Uuid6Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long ArgumentExceptionOid = 0x300000L;
+	public final static long ArgumentExceptionOid = 0xc400000000L;
 
 	@JSProperty
-	public final static long ArgumentOverflowExceptionOid = 0x310000L;
+	public final static long ArgumentOverflowExceptionOid = 0xc800000000L;
 
 	@JSProperty
-	public final static long ArgumentRangeExceptionOid = 0x320000L;
+	public final static long ArgumentRangeExceptionOid = 0xcc00000000L;
 
 	@JSProperty
-	public final static long ArgumentUnderflowExceptionOid = 0x330000L;
+	public final static long ArgumentUnderflowExceptionOid = 0xd000000000L;
 
 	@JSProperty
-	public final static long BigDecimalUtilOid = 0x340000L;
+	public final static long BigDecimalUtilOid = 0xd400000000L;
 
 	@JSProperty
-	public final static long CachedMessageLogOid = 0x350000L;
+	public final static long CachedMessageLogOid = 0xd800000000L;
 
 	@JSProperty
-	public final static long CannotDeleteNewInstanceExceptionOid = 0x360000L;
+	public final static long CannotDeleteNewInstanceExceptionOid = 0xdc00000000L;
 
 	@JSProperty
-	public final static long CannotMoveEditedObjectExceptionOid = 0x370000L;
+	public final static long CannotMoveEditedObjectExceptionOid = 0xe000000000L;
 
 	@JSProperty
-	public final static long CollisionDetectedExceptionOid = 0x380000L;
+	public final static long CollisionDetectedExceptionOid = 0xe400000000L;
 
 	@JSProperty
-	public final static long ConsoleMessageLogOid = 0x390000L;
+	public final static long ConsoleMessageLogOid = 0xe800000000L;
 
 	@JSProperty
-	public final static long DataNotFoundExceptionOid = 0x3a0000L;
+	public final static long DataNotFoundExceptionOid = 0xec00000000L; 
 
 	@JSProperty
-	public final static long DbExceptionOid = 0x3b0000L;
+	public final static long DbExceptionOid = 0xf000000000L;
 
 	@JSProperty
-	public final static long DbUtilOid = 0x3c0000L;
+	public final static long DbUtilOid = 0xf400000000L;
 
 	@JSProperty
-	public final static long DependentsDetectedExceptionOid = 0x3d0000L;
+	public final static long DependentsDetectedExceptionOid = 0xf800000000L;
 
 	@JSProperty
-	public final static long EditAlreadyOpenExceptionOid = 0x3e0000L;
+	public final static long EditAlreadyOpenExceptionOid = 0xfc00000000L;
 
 	@JSProperty
-	public final static long EmptyArgumentExceptionOid = 0x3f0000L;
+	public final static long EmptyArgumentExceptionOid = 0x10000000000L;
 
 	@JSProperty
-	public final static long FireOnInstanceOfOid = 0x400000L;
+	public final static long FireOnInstanceOfOid = 0x10400000000L;
 
 	@JSProperty
-	public final static long FiringListOid = 0x410000L;
+	public final static long FiringListOid = 0x10800000000L;
 
 	@JSProperty
-	public final static long HostAddrOid = 0x420000L;
+	public final static long HostAddrOid = 0x10c00000000L;
 
 	@JSProperty
-	public final static long InvalidArgumentExceptionOid = 0x430000L;
+	public final static long InvalidArgumentExceptionOid = 0x11000000000L;
 
 	@JSProperty
-	public final static long InvalidStateExceptionOid = 0x440000L;
+	public final static long InvalidStateExceptionOid = 0x11400000000L;
 
 	@JSProperty
-	public final static long KeyHashBaseOid = 0x450000L;
+	public final static long KeyHashBaseOid = 0x11800000000L;
 
 	@JSProperty
-	public final static long MessageLogOid = 0x460000L;
+	public final static long MessageLogOid = 0x11c00000000L;
 
 	@JSProperty
-	public final static long MtBooleanOid = 0x470000L;
+	public final static long MtBooleanOid = 0x12000000000L;
 
 	@JSProperty
-	public final static long MtBooleanArrayOid = MtBooleanOid | ArrayOid;
+	public final static long MtBooleanArrayOid = MtBooleanOid | IsArray;
 
 	@JSProperty
-	public final static long MtBooleanVArrayOid = MtBooleanOid | ArrayOid | InstanceOid;
+	public final static long MtBooleanVArrayOid = MtBooleanOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long MtByteOid = 0x480000L;
+	public final static long MtByteOid = 0x12400000000L;
 
 	@JSProperty
-	public final static long MtByteArrayOid = MtByteOid | ArrayOid;
+	public final static long MtByteArrayOid = MtByteOid | IsArray;
 
 	@JSProperty
-	public final static long MtByteVArrayOid = MtByteOid | ArrayOid | InstanceOid;
+	public final static long MtByteVArrayOid = MtByteOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long MtConfidence16Oid = 0x490000L;
+	public final static long MtConfidence16Oid = 0x12800000000L;
 
 	@JSProperty
-	public final static long MtConfidence16ArrayOid = MtConfidence16Oid | ArrayOid;
+	public final static long MtConfidence16ArrayOid = MtConfidence16Oid | IsArray;
 
 	@JSProperty
-	public final static long MtConfidence16VArrayOid = MtConfidence16Oid | ArrayOid | InstanceOid;
+	public final static long MtConfidence16VArrayOid = MtConfidence16Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long MtConfidence32Oid = 0x4a0000L;
+	public final static long MtConfidence32Oid = 0x12c00000000L;
 
 	@JSProperty
-	public final static long MtConfidence32ArrayOid = MtConfidence32Oid | ArrayOid;
+	public final static long MtConfidence32ArrayOid = MtConfidence32Oid | IsArray;
 
 	@JSProperty
-	public final static long MtConfidence32VArrayOid = MtConfidence32Oid | ArrayOid | InstanceOid;
+	public final static long MtConfidence32VArrayOid = MtConfidence32Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long MtConfidence64Oid = 0x4b0000;
+	public final static long MtConfidence64Oid = 0x13000000000L;
 
 	@JSProperty
-	public final static long MtConfidence64ArrayOid = MtConfidence64Oid | ArrayOid;
+	public final static long MtConfidence64ArrayOid = MtConfidence64Oid | IsArray;
 
 	@JSProperty
-	public final static long MtConfidence64VArrayOid = MtConfidence64Oid | ArrayOid | InstanceOid;
+	public final static long MtConfidence64VArrayOid = MtConfidence64Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long MtConfidence8Oid = 0x4c0000L;
+	public final static long MtConfidence8Oid = 0x13400000000L;
 
 	@JSProperty
-	public final static long MtConfidence8ArrayOid = MtConfidence8Oid | ArrayOid;
+	public final static long MtConfidence8ArrayOid = MtConfidence8Oid | IsArray;
 
 	@JSProperty
-	public final static long MtConfidence8VArrayOid = MtConfidence8Oid | ArrayOid | InstanceOid;
+	public final static long MtConfidence8VArrayOid = MtConfidence8Oid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long MtDoubleOid = 0x4d0000L;
+	public final static long MtDoubleOid = 0x13800000000L;
 
 	@JSProperty
-	public final static long MtDoubleArrayOid = MtDoubleOid | ArrayOid;
+	public final static long MtDoubleArrayOid = MtDoubleOid | IsArray;
 
 	@JSProperty
-	public final static long MtDoubleVArrayOid = MtDoubleOid | ArrayOid | InstanceOid;
+	public final static long MtDoubleVArrayOid = MtDoubleOid | IsArray | IsVirtual;
 
 	@JSProperty
-	public final static long MtFloatOid = 0x4e0000L;
+	public final static long MtFloatOid = 0x13c00000000L;
 
 	@JSProperty
-	public final static long MtFloatArrayOid = MtFloatOid | ArrayOid;
+	public final static long MtFloatArrayOid = MtFloatOid | IsArray;
 
 	@JSProperty
-	public final static long MtFloatVArrayOid = MtFloatOid | ArrayOid | InstanceOid;
+	public final static long MtFloatVArrayOid = MtFloatOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtHostAddrOid = 0x4f0000L;
 
 	@JSProperty
-	public final static long MtHostAddrArrayOid = MtHostAddrOid | ArrayOid;
+	public final static long MtHostAddrArrayOid = MtHostAddrOid | IsArray;
 
 	@JSProperty
-	public final static long MtHostAddrVArrayOid = MtHostAddrOid | ArrayOid | InstanceOid;
+	public final static long MtHostAddrVArrayOid = MtHostAddrOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtInt16Oid = 0x500000L;
 
 	@JSProperty
-	public final static long MtInt16ArrayOid = MtInt16Oid | ArrayOid;
+	public final static long MtInt16ArrayOid = MtInt16Oid | IsArray;
 
 	@JSProperty
-	public final static long MtInt16VArrayOid = MtInt16Oid | ArrayOid | InstanceOid;
+	public final static long MtInt16VArrayOid = MtInt16Oid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtInt32Oid = 0x510000L;
 
 	@JSProperty
-	public final static long MtInt32ArrayOid = MtInt32Oid | ArrayOid;
+	public final static long MtInt32ArrayOid = MtInt32Oid | IsArray;
 
 	@JSProperty
-	public final static long MtInt32VArrayOid = MtInt32Oid | ArrayOid | InstanceOid;
+	public final static long MtInt32VArrayOid = MtInt32Oid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtInt64Oid = 0x520000L;
 
 	@JSProperty
-	public final static long MtInt64ArrayOid =MtInt64Oid | ArrayOid; 
+	public final static long MtInt64ArrayOid =MtInt64Oid | IsArray; 
 
 	@JSProperty
-	public final static long MtInt64VArrayOid = MtInt64Oid | ArrayOid | InstanceOid;
+	public final static long MtInt64VArrayOid = MtInt64Oid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtInt8Oid = 0x530000L;
 
 	@JSProperty
-	public final static long MtInt8ArrayOid =  MtInt8Oid | ArrayOid;
+	public final static long MtInt8ArrayOid =  MtInt8Oid | IsArray;
 
 	@JSProperty
-	public final static long MtInt8VArrayOid = MtInt8Oid | ArrayOid | InstanceOid;
+	public final static long MtInt8VArrayOid = MtInt8Oid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtLocalDateOid = 0x540000L;
 
 	@JSProperty
-	public final static long MtLocalDateArrayOid = MtLocalDateOid | ArrayOid;
+	public final static long MtLocalDateArrayOid = MtLocalDateOid | IsArray;
 
 	@JSProperty
-	public final static long MtLocalDateVArrayOid = MtLocalDateOid | ArrayOid | InstanceOid;
+	public final static long MtLocalDateVArrayOid = MtLocalDateOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtLocalTimeOid = 0x550000L;
 
 	@JSProperty
-	public final static long MtLocalTimeArrayOid = MtLocalTimeOid | ArrayOid;
+	public final static long MtLocalTimeArrayOid = MtLocalTimeOid | IsArray;
 
 	@JSProperty
-	public final static long MtLocalTimeVArrayOid = MtLocalTimeOid | ArrayOid | InstanceOid;
+	public final static long MtLocalTimeVArrayOid = MtLocalTimeOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtLocalDateTimeOid = 0x560000L;
 
 	@JSProperty
-	public final static long MtLocalDateTimeArrayOid = MtLocalDateTimeOid | ArrayOid;
+	public final static long MtLocalDateTimeArrayOid = MtLocalDateTimeOid | IsArray;
 
 	@JSProperty
-	public final static long MtLocalDateTimeVArrayOid = MtLocalDateTimeOid | ArrayOid | InstanceOid;
+	public final static long MtLocalDateTimeVArrayOid = MtLocalDateTimeOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtTzDateOid = 0x570000L;
 
 	@JSProperty
-	public final static long MtTzDateArrayOid = MtTzDateOid | ArrayOid;
+	public final static long MtTzDateArrayOid = MtTzDateOid | IsArray;
 
 	@JSProperty
-	public final static long MtTzDateVArrayOid = MtTzDateOid | ArrayOid | InstanceOid;
+	public final static long MtTzDateVArrayOid = MtTzDateOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtTzTimeOid = 0x580000L;
 
 	@JSProperty
-	public final static long MtTzTimeArrayOid = MtTzTimeOid | ArrayOid;
+	public final static long MtTzTimeArrayOid = MtTzTimeOid | IsArray;
 
 	@JSProperty
-	public final static long MtTzTimeVArrayOid = MtTzTimeOid | ArrayOid | InstanceOid;
+	public final static long MtTzTimeVArrayOid = MtTzTimeOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtTzTimestampOid = 0x590000L;
 
 	@JSProperty
-	public final static long MtTzTimestampArrayOid = MtTzTimestampOid | ArrayOid;
+	public final static long MtTzTimestampArrayOid = MtTzTimestampOid | IsArray;
 
 	@JSProperty
-	public final static long MtTzTimestampVArrayOid = MtTzTimestampOid | ArrayOid | InstanceOid;
+	public final static long MtTzTimestampVArrayOid = MtTzTimestampOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtMd5KeyHashOid = 0x5a0000L;
 
 	@JSProperty
-	public final static long MtMd5KeyHashArrayOid = MtMd5KeyHashOid | ArrayOid;
+	public final static long MtMd5KeyHashArrayOid = MtMd5KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long MtMd5KeyHashVArrayOid = MtMd5KeyHashOid | ArrayOid | InstanceOid;
+	public final static long MtMd5KeyHashVArrayOid = MtMd5KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtNmTokenOid = 0x5b0000L;
 
 	@JSProperty
-	public final static long MtNmTokenArrayOid = MtNmTokenOid | ArrayOid;
+	public final static long MtNmTokenArrayOid = MtNmTokenOid | IsArray;
 
 	@JSProperty
-	public final static long MtNmTokenVArrayOid = MtNmTokenOid | ArrayOid | InstanceOid;
+	public final static long MtNmTokenVArrayOid = MtNmTokenOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtNmTokensOid = 0x5c0000L;
 
 	@JSProperty
-	public final static long MtNmTokensArrayOid = MtNmTokensOid | ArrayOid;
+	public final static long MtNmTokensArrayOid = MtNmTokensOid | IsArray;
 
 	@JSProperty
-	public final static long MtNmTokensVArrayOid = MtNmTokensOid | ArrayOid | InstanceOid;
+	public final static long MtNmTokensVArrayOid = MtNmTokensOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtReferenceOid = 0x5d0000L;
 
 	@JSProperty
-	public final static long MtReferenceArrayOid = MtReferenceOid | ArrayOid;
+	public final static long MtReferenceArrayOid = MtReferenceOid | IsArray;
 
 	@JSProperty
-	public final static long MtReferenceVArrayOid = MtReferenceOid | ArrayOid | InstanceOid;
+	public final static long MtReferenceVArrayOid = MtReferenceOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtResourceOid = 0x5e0000L;
 
 	@JSProperty
-	public final static long MtResourceArrayOid = MtResourceOid | ArrayOid;
+	public final static long MtResourceArrayOid = MtResourceOid | IsArray;
 
 	@JSProperty
-	public final static long MtResourceVArrayOid = MtResourceOid | ArrayOid | InstanceOid;
+	public final static long MtResourceVArrayOid = MtResourceOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtResourceBundleOid = 0x5f0000L;
 
 	@JSProperty
-	public final static long MtResourceBundleArrayOid = MtResourceBundleOid | ArrayOid;
+	public final static long MtResourceBundleArrayOid = MtResourceBundleOid | IsArray;
 
 	@JSProperty
-	public final static long MtResourceBundleVArrayOid = MtResourceBundleOid | ArrayOid | InstanceOid;
+	public final static long MtResourceBundleVArrayOid = MtResourceBundleOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtSha224KeyHashOid = 0x600000L;
 
 	@JSProperty
-	public final static long MtSha224KeyHashArrayOid = MtSha224KeyHashOid | ArrayOid;
+	public final static long MtSha224KeyHashArrayOid = MtSha224KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long MtSha224KeyHashVArrayOid = MtSha224KeyHashOid | ArrayOid | InstanceOid;
+	public final static long MtSha224KeyHashVArrayOid = MtSha224KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtSha256KeyHashOid = 0x610000L;
 
 	@JSProperty
-	public final static long MtSha256KeyHashArrayOid = MtSha256KeyHashOid | ArrayOid;
+	public final static long MtSha256KeyHashArrayOid = MtSha256KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long MtSha256KeyHashVArrayOid = MtSha256KeyHashOid | ArrayOid | InstanceOid;
+	public final static long MtSha256KeyHashVArrayOid = MtSha256KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtSha384KeyHashOid = 0x620000L;
 
 	@JSProperty
-	public final static long MtSha384KeyHashArrayOid = MtSha384KeyHashOid | ArrayOid;
+	public final static long MtSha384KeyHashArrayOid = MtSha384KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long MtSha384KeyHashVArrayOid = MtSha384KeyHashOid | ArrayOid | InstanceOid;
+	public final static long MtSha384KeyHashVArrayOid = MtSha384KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtSha512KeyHashOid = 0x630000L;
 
 	@JSProperty
-	public final static long MtSha512KeyHashArrayOid = MtSha512KeyHashOid | ArrayOid;
+	public final static long MtSha512KeyHashArrayOid = MtSha512KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long MtSha512KeyHashVArrayOid = MtSha512KeyHashOid | ArrayOid | InstanceOid;
+	public final static long MtSha512KeyHashVArrayOid = MtSha512KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtSha3224KeyHashOid = 0x640000L;
 
 	@JSProperty
-	public final static long MtSha3224KeyHashArrayOid = MtSha3224KeyHashOid | ArrayOid;
+	public final static long MtSha3224KeyHashArrayOid = MtSha3224KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long MtSha3224KeyHashVArrayOid = MtSha3224KeyHashOid | ArrayOid | InstanceOid;
+	public final static long MtSha3224KeyHashVArrayOid = MtSha3224KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtSha3256KeyHashOid = 0x650000L;
 
 	@JSProperty
-	public final static long MtSha3256KeyHashArrayOid = MtSha3256KeyHashOid | ArrayOid;
+	public final static long MtSha3256KeyHashArrayOid = MtSha3256KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long MtSha3256KeyHashVArrayOid = MtSha3256KeyHashOid | ArrayOid | InstanceOid;
+	public final static long MtSha3256KeyHashVArrayOid = MtSha3256KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtSha3384KeyHashOid = 0x660000L;
 
 	@JSProperty
-	public final static long MtSha3384KeyHashArrayOid = MtSha3384KeyHashOid | ArrayOid;
+	public final static long MtSha3384KeyHashArrayOid = MtSha3384KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long MtSha3384KeyHashVArrayOid = MtSha3384KeyHashOid | ArrayOid | InstanceOid;
+	public final static long MtSha3384KeyHashVArrayOid = MtSha3384KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtSha3512KeyHashOid = 0x670000L;
 
 	@JSProperty
-	public final static long MtSha3512KeyHashArrayOid = MtSha3512KeyHashOid | ArrayOid;
+	public final static long MtSha3512KeyHashArrayOid = MtSha3512KeyHashOid | IsArray;
 
 	@JSProperty
-	public final static long MtSha3512KeyHashVArrayOid = MtSha3512KeyHashOid | ArrayOid | InstanceOid;
+	public final static long MtSha3512KeyHashVArrayOid = MtSha3512KeyHashOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtStringOid = 0x680000L;
 
 	@JSProperty
-	public final static long MtStringArrayOid = MtStringOid | ArrayOid;
+	public final static long MtStringArrayOid = MtStringOid | IsArray;
 
 	@JSProperty
-	public final static long MtStringVArrayOid = MtStringOid | ArrayOid | InstanceOid;
+	public final static long MtStringVArrayOid = MtStringOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtTokenOid = 0x690000L;
 
 	@JSProperty
-	public final static long MtTokenArrayOid = MtTokenOid | ArrayOid;
+	public final static long MtTokenArrayOid = MtTokenOid | IsArray;
 
 	@JSProperty
-	public final static long MtTokenVArrayOid = MtTokenOid | ArrayOid | InstanceOid;
+	public final static long MtTokenVArrayOid = MtTokenOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtTokensOid = 0x6a0000L;
 
 	@JSProperty
-	public final static long MtTokensArrayOid = MtTokensOid | ArrayOid;
+	public final static long MtTokensArrayOid = MtTokensOid | IsArray;
 
 	@JSProperty
-	public final static long MtTokensVArrayOid = MtTokensOid | ArrayOid | InstanceOid;
+	public final static long MtTokensVArrayOid = MtTokensOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtTriStateOid = 0x6b0000L;
 
 	@JSProperty
-	public final static long MtTriStateArrayOid = MtTriStateOid | ArrayOid;
+	public final static long MtTriStateArrayOid = MtTriStateOid | IsArray;
 
 	@JSProperty
-	public final static long MtTriStateVArrayOid = MtTriStateOid | ArrayOid | InstanceOid;
+	public final static long MtTriStateVArrayOid = MtTriStateOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtUInt16Oid = 0x6c0000L;
 
 	@JSProperty
-	public final static long MtUInt16ArrayOid = MtUInt16Oid | ArrayOid;
+	public final static long MtUInt16ArrayOid = MtUInt16Oid | IsArray;
 
 	@JSProperty
-	public final static long MtUInt16VArrayOid = MtUInt16Oid | ArrayOid | InstanceOid;
+	public final static long MtUInt16VArrayOid = MtUInt16Oid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtUInt32Oid = 0x6d0000L;
 
 	@JSProperty
-	public final static long MtUInt32ArrayOid = MtUInt32Oid | ArrayOid;
+	public final static long MtUInt32ArrayOid = MtUInt32Oid | IsArray;
 
 	@JSProperty
-	public final static long MtUInt32VArrayOid = MtUInt32Oid | ArrayOid | InstanceOid;
+	public final static long MtUInt32VArrayOid = MtUInt32Oid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtUInt64Oid = 0x6e0000L;
 
 	@JSProperty
-	public final static long MtUInt64ArrayOid = MtUInt64Oid | ArrayOid;
+	public final static long MtUInt64ArrayOid = MtUInt64Oid | IsArray;
 
 	@JSProperty
-	public final static long MtUInt64VArrayOid = MtUInt64Oid | ArrayOid | InstanceOid;
+	public final static long MtUInt64VArrayOid = MtUInt64Oid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtUInt8Oid = 0x6f0000L;
 
 	@JSProperty
-	public final static long MtUInt8ArrayOid = MtUInt8Oid | ArrayOid;
+	public final static long MtUInt8ArrayOid = MtUInt8Oid | IsArray;
 
 	@JSProperty
-	public final static long MtUInt8VArrayOid = MtUInt8Oid | ArrayOid | InstanceOid;
+	public final static long MtUInt8VArrayOid = MtUInt8Oid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtUrlOid = 0x700000L;
 
 	@JSProperty
-	public final static long MtUrlArrayOid = MtUrlOid | ArrayOid;
+	public final static long MtUrlArrayOid = MtUrlOid | IsArray;
 
 	@JSProperty
-	public final static long MtUrlVArrayOid = MtUrlOid | ArrayOid | InstanceOid;
+	public final static long MtUrlVArrayOid = MtUrlOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtUtf8StringOid = 0x710000L;
 
 	@JSProperty
-	public final static long MtUtf8StringArrayOid = MtUtf8StringOid | ArrayOid;
+	public final static long MtUtf8StringArrayOid = MtUtf8StringOid | IsArray;
 
 	@JSProperty
-	public final static long MtUtf8StringVArrayOid = MtUtf8StringOid | ArrayOid | InstanceOid;
+	public final static long MtUtf8StringVArrayOid = MtUtf8StringOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtUtf16StringOid = 0x720000L;
 
 	@JSProperty
-	public final static long MtUtf16StringArrayOid = MtUtf16StringOid | ArrayOid;
+	public final static long MtUtf16StringArrayOid = MtUtf16StringOid | IsArray;
 
 	@JSProperty
-	public final static long MtUtf16StringVArrayOid = MtUtf16StringOid | ArrayOid | InstanceOid;
+	public final static long MtUtf16StringVArrayOid = MtUtf16StringOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtUtf32StringOid = 0x730000L;
 
 	@JSProperty
-	public final static long MtUtf32StringArrayOid = MtUtf32StringOid | ArrayOid;
+	public final static long MtUtf32StringArrayOid = MtUtf32StringOid | IsArray;
 
 	@JSProperty
-	public final static long MtUtf32StringVArrayOid = MtUtf32StringOid | ArrayOid | InstanceOid;
+	public final static long MtUtf32StringVArrayOid = MtUtf32StringOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtUuidOid = 0x740000L;
 
 	@JSProperty
-	public final static long MtUuidArrayOid = MtUuidOid | ArrayOid;
+	public final static long MtUuidArrayOid = MtUuidOid | IsArray;
 
 	@JSProperty
-	public final static long MtUuidVArrayOid = MtUuidOid | ArrayOid | InstanceOid;
+	public final static long MtUuidVArrayOid = MtUuidOid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MtUuid6Oid = 0x750000L;
 
 	@JSProperty
-	public final static long MtUuid6ArrayOid = MtUuid6Oid | ArrayOid;
+	public final static long MtUuid6ArrayOid = MtUuid6Oid | IsArray;
 
 	@JSProperty
-	public final static long MtUuid6VArrayOid = MtUuid6Oid | ArrayOid | InstanceOid;
+	public final static long MtUuid6VArrayOid = MtUuid6Oid | IsArray | IsVirtual;
 
 	@JSProperty
 	public final static long MustOverrideExceptionOid = 0x760000L;
