@@ -67,10 +67,10 @@
 	<parent>
 		<groupId>server.markhome</groupId>
 		<artifactId>server.markhome.giai</artifactId>
-		<version>1.1.42-alpha22-202612070000</version>
+		<version>1.1.42-alpha22-202612120000</version>
 	</parent>
 	<artifactId>giai-core</artifactId>
-	<version>1.1.42-alpha22-202612070000</version>
+	<version>1.1.42-alpha22-202612120000</version>
 	<groupId>server.markhome.giai</groupId>
 	<name>giai-core</name>
 	<description>GiAI v1.1 Core Services</description>
@@ -83,13 +83,13 @@
 		<url>https://github.com/msobkow/server.markhome.giai/</url>
 		<project.url>https://msobkow.github.io/</project.url>
 		<project.scm.url>https://github.com/msobkow/server.markhome.giai.git</project.scm.url>
-		<project.build.outputTimestamp>2026-12-03T00:00:00Z</project.build.outputTimestamp>
+		<project.build.outputTimestamp>2026-12-12T00:00:00Z</project.build.outputTimestamp>
 		<package.mainClass>server.markhome.giai.core.GiAILibEntry</package.mainClass>
 		<package.testMainClass>server.markhome.giai.core.testGiAILibEntry</package.testMainClass>
-		<giai.version>1.1.42-alpha22-202612070000</giai.version>
+		<giai.version>1.1.42-alpha22-202612120000</giai.version>
 		<commons.rc.version>alpha22</commons.rc.version>
 		<giai.rc.version>alpha22</giai.rc.version>
-		<core.giai.version>1.1.42-alpha22-202612070000</core.giai.version>
+		<core.giai.version>1.1.42-alpha22-202612120000</core.giai.version>
 		<core.giai.rc.version>alpha22</core.giai.rc.version>
 		<rat.skip>true</rat.skip>
 		<changes.announcementDirectory>.</changes.announcementDirectory>
@@ -113,6 +113,7 @@
 		<commons.changes.version>3.0.0-M3</commons.changes.version>
 		<commons.checkstyle-plugin.version>3.6.0</commons.checkstyle-plugin.version>
 		<commons.checkstyle.version>14.0.0</commons.checkstyle.version>
+		<commons.codec.version>1.23.0</commons.codec.version>
 		<commons.commons-build-plugin.version>1.16.1</commons.commons-build-plugin.version>
 		<commons.commons-release-plugin.version>1.9.2</commons.commons-release-plugin.version>
 		<commons.compiler.compilerVersion />
@@ -492,6 +493,11 @@
 				<artifactId>jsr305</artifactId>
 				<version>${google-code-findbugs.version}</version>
 				<scope>test</scope>
+			</dependency>
+			<dependency>
+				<groupId>org.apache.commons</groupId>
+				<artifactId>commons-codec</artifactId>
+				<version>${commons.codec.version}</version>
 			</dependency>
 		</dependencies>
 	</dependencyManagement>

@@ -117,19 +117,19 @@ public interface IGiAIAnyObj {
 	}
 
 	@JSProperty
-	public static final long NullOid = 0x40000000;
+	public static final long NullOid = 0x40000000L;
 
 	@JSProperty
-	public static final long NotNullOid = 0x50000000;
+	public static final long NotNullOid = 0x50000000L;
 
 	@JSProperty
-	public static final long Null = 0x0;
+	public static final long Null = 0x0L;
 
 	@JSProperty
-	public static final long NotNull = 0x1;
+	public static final long NotNull = 0x1L;
 
 	@JSProperty
-	public static final long MaskNull = 0x1;
+	public static final long MaskNull = 0x1L;
 
 	/**
 	 *	Does this Oid indicate a Null value?
@@ -156,19 +156,19 @@ public interface IGiAIAnyObj {
 	}
 
 	@JSProperty
-	public static final long UnknownOid = 0x60000000;
+	public static final long UnknownOid = 0x60000000L;
 
 	@JSProperty
-	public static final long KnownOid = 0x70000000;
+	public static final long KnownOid = 0x70000000L;
 
 	@JSProperty
-	public static final long Unknown = 0x0;
+	public static final long Unknown = 0x0L;
 
 	@JSProperty
-	public static final long Known = 0x2;
+	public static final long Known = 0x2L;
 
 	@JSProperty
-	public static final long MaskUnknown = 0x2;
+	public static final long MaskUnknown = 0x2L;
 
 	/**
 	 *	Does this Oid indicate an Unknown value? Unknown values are statistically irrelevant because they deviate by more than 30 percent from the average and the median.
@@ -195,19 +195,19 @@ public interface IGiAIAnyObj {
 	}
 
 	@JSProperty
-	public static final long StaticOid = 0x80000000;
+	public static final long StaticOid = 0x80000000L;
 
 	@JSProperty
-	public static final long VirtualOid = 0x90000000;
+	public static final long VirtualOid = 0x90000000L;
 
 	@JSProperty
-    public static final long IsVirtual = 0x0;
+    public static final long IsVirtual = 0x0L;
 
 	@JSProperty
-	public static final long IsStatic = 0x4;
+	public static final long IsStatic = 0x4L;
 
 	@JSProperty
-	public static final long MaskStatic = 0x4;
+	public static final long MaskStatic = 0x4L;
 
 	/**
 	 *	Does this Oid indicate a Static value? Static values are usually implemented a singletons. Static values are never virtual because they can't be dereferenced from an instance that would support operator/method overloading.
@@ -234,19 +234,19 @@ public interface IGiAIAnyObj {
 	}
 
 	@JSProperty
-	public static final long IsModifiableOid = 0xa0000000;
+	public static final long IsModifiableOid = 0xa0000000L;
 
 	@JSProperty
-	public static final long IsReadOnlyOid = 0xb0000000;
+	public static final long IsReadOnlyOid = 0xb0000000L;
 
 	@JSProperty
-	public static final long IsReadOnly = 0x0;
+	public static final long IsReadOnly = 0x0L;
 
 	@JSProperty
-    public static final long IsModifiable = 0x8;
+    public static final long IsModifiable = 0x8L;
 
 	@JSProperty
-	public static final long MaskIsModifiable = 0x8;
+	public static final long MaskIsModifiable = 0x8L;
 
 	/**
 	 *	Does this Oid indicate a Modifiable value?
@@ -273,19 +273,19 @@ public interface IGiAIAnyObj {
 	}
 
 	@JSProperty
-	public static final long IsRequiredOid = 0xc0000000;
+	public static final long IsRequiredOid = 0xc0000000L;
 
 	@JSProperty
-	public static final long IsOptionalOid = 0xd0000000;
+	public static final long IsOptionalOid = 0xd0000000L;
 
 	@JSProperty
-    public static final long IsOptional = 0x00;
+    public static final long IsOptional = 0x00L;
 
 	@JSProperty
-	public static final long IsRequired = 0x10;
+	public static final long IsRequired = 0x10L;
 
 	@JSProperty
-	public static final long MaskIsRequired = 0x10;
+	public static final long MaskIsRequired = 0x10L;
 
 	/**
 	 *	Does this Oid indicate a Required value?
@@ -312,19 +312,19 @@ public interface IGiAIAnyObj {
 	}
 
 	@JSProperty
-	public static final long PKeyOid = 0xe0000000;
+	public static final long PKeyOid = 0xe0000000L;
 
 	@JSProperty
-	public static final long DataOid = 0xf0000000;
+	public static final long DataOid = 0xf0000000L;
 
 	@JSProperty
-	public static final long IsData = 0x00;
+	public static final long IsData = 0x00L;
 
 	@JSProperty
-	public static final long IsPKey = 0x20;
+	public static final long IsPKey = 0x20L;
 
 	@JSProperty
-	public static final long MaskPKey = 0x20;
+	public static final long MaskPKey = 0x20L;
 
 	/**
 	 *	Does this Oid indicate a Primary Key value? Primary Key values are essential to the operation of the code.
@@ -351,19 +351,19 @@ public interface IGiAIAnyObj {
 	}
 
 	@JSProperty
-	public static final long RecordOid = 0x100000000;
+	public static final long RecordOid = 0x100000000L;
 
 	@JSProperty
-	public static final long KeyOid = 0x200000000;
+	public static final long KeyOid = 0x200000000L;
 
 	@JSProperty
-	public static final long IsKey = 0x00;
+	public static final long IsKey = 0x00L;
 
 	@JSProperty
-	public static final long IsRecord = 0x40;
+	public static final long IsRecord = 0x40L;
 
 	@JSProperty
-	public static final long MaskRecord = 0x40;
+	public static final long MaskRecord = 0x40L;
 
 	/**
 	 *	Does this Oid indicate a Record value? Record values are essential to the operation of the code.
@@ -390,19 +390,19 @@ public interface IGiAIAnyObj {
 	}
 
 	@JSProperty
-	public static final long HistoricalOid = 0x300000000;
+	public static final long HistoricalOid = 0x300000000L;
 
 	@JSProperty
-	public static final long CurrentOid = 0x400000000;
+	public static final long CurrentOid = 0x400000000L;
 
 	@JSProperty
-	public static final long IsCurrent = 0x00;
+	public static final long IsCurrent = 0x00L;
 
 	@JSProperty
-	public static final long IsHistorical = 0x80;
+	public static final long IsHistorical = 0x80L;
 
 	@JSProperty
-	public static final long MaskHistorical = 0x80;
+	public static final long MaskHistorical = 0x80L;
 
 	/**
 	 *	Does this Oid indicate a Historical value? Historical values are essential for restoring prior versions of modifiable data.
@@ -429,22 +429,19 @@ public interface IGiAIAnyObj {
 	}
 
 	@JSProperty
-	public static final long SentOid = 0x500000000;
+	public static final long SentOid = 0x500000000L;
 
 	@JSProperty
-	public static final long ReceivedOid = 0x600000000;
+	public static final long ReceivedOid = 0x600000000L;
 
 	@JSProperty
-	public static final long SentOid = 0x0100;
+	public static final long IsSentObject = 0x100L;
 
 	@JSProperty
-	public static final long IsSentObject = 0x100;
+	public static final long IsReceivedObject = 0x00L;
 
 	@JSProperty
-	public static final long IsReceivedObject = 0x00;
-
-	@JSProperty
-	public static final long MaskSentObject = 0x100;
+	public static final long MaskSentObject = 0x100L;
 
 	/**
 	 *	Does this Oid indicate a Sent value? All communications are presumed to be bi-directional with a response received for every request sent.
@@ -471,22 +468,19 @@ public interface IGiAIAnyObj {
 	}
 
 	@JSProperty
-	public static final long VisibleOid = 0x700000000;
+	public static final long VisibleOid = 0x700000000L;
 
 	@JSProperty
-	public static final long InvisibleOid = 0x800000000;
+	public static final long InvisibleOid = 0x800000000L;
 
 	@JSProperty
-	public static final long VisibleOid = 0x200;
+	public static final long IsVisible = 0x200L;
 
 	@JSProperty
-	public static final long IsVisible = 0x200;
+	public static final long IsInvisible = 0x000L;
 
 	@JSProperty
-	public static final long IsInvisible = 0x000;
-
-	@JSProperty
-	public static final long MaskVisible = 0x200;
+	public static final long MaskVisible = 0x200L;
 
 	/**
 	 *	Does this Oid indicate a Visible value? Visible values can be presented to the user, though user preferences might hide the value.
@@ -509,32 +503,32 @@ public interface IGiAIAnyObj {
 	 */
 	@JSExport
 	public static boolean isInvisble(long value) {
-		return((value & MaskVisible) == 0x0);
+		return((value & MaskVisible) == IsInvisible);
 	}
 
 	@JSProperty
-	public static final long InstanceOid = 0x900000000;
+	public static final long InstanceOid = 0x900000000L;
 
 	@JSProperty
-	public static final long ArrayOid = 0xa00000000;
+	public static final long ArrayOid = 0xa00000000L;
 
 	@JSProperty
-	public static final long IsInstance = 0x400;
+	public static final long IsInstance = 0x400L;
 
 	@JSProperty
-	public static final long IsArray = 0x000;
+	public static final long IsArray = 0x000L;
 
 	@JSProperty
-	public static final long MaskInstance = 0x400;
+	public static final long MaskInstance = 0x400L;
 
 	@JSProperty
-	public static final long ReservedFlag = 0x800;
+	public static final long ReservedFlag = 0x800L;
 
 	@JSProperty
-	public static final long ReservedOid1ForFlag = 0xb00000000;
+	public static final long ReservedOid1ForFlag = 0xb00000000L;
 
 	@JSProperty
-	public static final long ReservedOid2ForFlag = 0xc00000000;
+	public static final long ReservedOid2ForFlag = 0xc00000000L;
 
 	/**
 	 *	Does this Oid indicate an Instance value? Instance values are usually from a data object or buffer.
@@ -557,7 +551,7 @@ public interface IGiAIAnyObj {
 	 */
 	@JSExport
 	public static boolean isArray(long value) {
-		return((value & MaskInstance) == 0x0);
+		return((value & MaskInstance) == IsArray);
 	}
 
 	@JSProperty
