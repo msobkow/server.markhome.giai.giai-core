@@ -68,6 +68,8 @@ import org.teavm.jso.JSExport;
 import org.teavm.jso.JSObject;
 import org.teavm.jso.JSProperty;
 
+import java.time.*;
+
 
 /**
  * GiAINotSupportedException is thrown when a method is not supported by a particular class.  This is distinct from MustOverride and NotImplementedYet in that the method will never be valid for this class.

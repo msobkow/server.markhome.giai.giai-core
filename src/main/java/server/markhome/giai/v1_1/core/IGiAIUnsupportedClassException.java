@@ -68,6 +68,8 @@ import org.teavm.jso.JSExport;
 import org.teavm.jso.JSObject;
 import org.teavm.jso.JSProperty;
 
+import java.time.*;
+
 
 /**
  * IGiAIUnsupportedClassException is thrown when an argument is not a supported interface instance or derivative.

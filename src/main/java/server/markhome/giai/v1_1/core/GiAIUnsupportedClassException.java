@@ -68,6 +68,8 @@ import org.teavm.jso.JSExport;
 import org.teavm.jso.JSObject;
 import org.teavm.jso.JSProperty;
 
+import java.time.*;
+
 
 /**
  * GiAIUnsupportedClassException is thrown when an argument is not a supported class instance or derivative.

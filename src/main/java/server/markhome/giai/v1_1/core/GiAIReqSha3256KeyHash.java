@@ -68,6 +68,8 @@ import org.teavm.jso.JSExport;
 import org.teavm.jso.JSObject;
 import org.teavm.jso.JSProperty;
 
+import java.time.*;
+
 /**
  * GiAIReqSha256KeyHash extends GiAISha256KeyHash with the appropriate behavior for the isNull() and setNull() method signatures.
  *

@@ -68,6 +68,8 @@ import org.teavm.jso.JSExport;
 import org.teavm.jso.JSObject;
 import org.teavm.jso.JSProperty;
 
+import java.time.*;
+
 import java.util.*;
 
 /**
@@ -149,5 +151,5 @@ public interface IGiAIMtMd5KeyHash extends IGiAIAnyObj {
 	 *	@return The value this instance has after attempting to change the value; if the current value was not the one expected, the current value of the multi-threaded object is returned.  Otherwise the new current value is returned.
 	 */
 	@JSProperty
-	public IGiAIMd5KeyHash set(Md5KeyHash expected, Md5KeyHash value);
+	public IGiAIMd5KeyHash set(IGiAIMd5KeyHash expected, IGiAIMd5KeyHash value);
 }

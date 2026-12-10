@@ -68,6 +68,8 @@ import org.teavm.jso.JSExport;
 import org.teavm.jso.JSObject;
 import org.teavm.jso.JSProperty;
 
+import java.time.*;
+
 public class GiAIFireOnInstanceOf {
 	
 	protected Class<?> instOf = null;

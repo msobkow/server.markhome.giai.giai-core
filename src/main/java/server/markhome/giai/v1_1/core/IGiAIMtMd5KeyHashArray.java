@@ -68,6 +68,8 @@ import org.teavm.jso.JSExport;
 import org.teavm.jso.JSObject;
 import org.teavm.jso.JSProperty;
 
+import java.time.*;
+
 import java.util.*;
 
 /**
@@ -130,7 +132,7 @@ public interface IGiAIMtMd5KeyHashArray extends IGiAIAnyObj {
 	 *	@return An instance that provides the service method implementations.
 	 */
 	 @JSExport
-	 public IGiAIMtMd5KeyHashArray getInstance(IGiAIKeyHash128[] initValue);
+	 public IGiAIMtMd5KeyHashArray getInstance(IGiAIMd5KeyHash[] initValue);
 
 	/**
 	 *	Get the value this instance currently references.
@@ -138,7 +140,7 @@ public interface IGiAIMtMd5KeyHashArray extends IGiAIAnyObj {
 	 *	@return The current value of this instance.
 	 */
 	@JSProperty
-	public IGiAIKeyHash128[] get();
+	public IGiAIMd5KeyHash[] get();
 
 	/**
 	 *	Set the <i>value</i> this instance is to reference if the current value matches <i>expected</i>.
@@ -149,5 +151,5 @@ public interface IGiAIMtMd5KeyHashArray extends IGiAIAnyObj {
 	 *	@return The value this instance has after attempting to change the value; if the current value was not the one expected, the current value of the multi-threaded object is returned.  Otherwise the new current value is returned.
 	 */
 	@JSProperty
-	public IGiAIKeyHash128[] set(KeyHash128[] expected, KeyHash128[] value);
+	public IGiAIMd5KeyHash[] set(IGiAIMd5KeyHash[] expected, IGiAIMd5KeyHash[] value);
 }
