@@ -80,7 +80,7 @@ import java.util.List;
 import java.util.Set;
 
 /**
- *	IGiAIMd5KeyHash implements key hash using an MD5 algorithm.
+ *	IGiAIROMd5KeyHash implements key hash using an MD5 algorithm that should be treated as read-only; the setters are only for use by JPA internals.
  *
  *	@since 2026
  *	@author Mark Sobkow (mark.sobkow@gmail.com)
@@ -656,22 +656,4 @@ public interface IGiAIROMd5KeyHash extends IGiAIKeyHashBase {
 	 */
 	@JSExport
 	public void setBytes(byte[] a, int o, int l);
-
-	/*
-	 *	Think of the following JPA setter as being a protected method that only subclasses of read only objects should ever access, and the "friend" JPA implementation classes. The general public should forget it exists until told otherwise in the modifiable subclass that provides appropriate multi-threaded setters.
-	 *
-	 *	Set the byte array for key value k to a copy of the byte array a starting at the offset o for the length l. If a is null, set the key data to zeroes.  We want the KeyHash to be immutable so this method shouldn't even exist, but it is necessary for JPA. This is the only code that should use this method.
-	 *
-	 *	@param k The key value to be updated.
-	 *	@param a The byte array to use for the update.  If it is null, then k's key data is set to zeroes.
-	 */
-	@JSExport
-	public static void setBytes(IGiAIROMd5KeyHash k, byte[] a) {
-		if(k != null) {
-			k.setBytes(a);
-		}
-		else {
-			throw IGiAINullArgumentException.getInstance(GiAIROMd5KeyHash.class, "setBytes", 1, "k");
-		}
-	}
 }

@@ -78,7 +78,7 @@ import java.util.*;
  *	@since 2026
  *	@author Mark Sobkow (mark.sobkow@gmail.com)
  */
-public interface IGiAIMtReference {
+public interface IGiAIMtReference extends IGiAIAnyObj {
 
 	/**
 	 *	The service singleton has to be thread-safe.
