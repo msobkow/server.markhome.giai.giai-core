@@ -4,20 +4,6 @@ Copyright (c) 2016-2027 Mark Stephen Sobkow (mail:mark.sobkow@gmail.com)
 
 LICENSE INFORMATION
 
-A GiAI 1.1 Transferrable Ethical Commercial License would apply to any project source code for a covered GiAI 1.1 Library General Public Licensed module,
-
-Your GiAI 1.1 Transferrable Ethical Commercial License will not necessarily be terminated if the organization is rebranded, merged, or restructured, provided that the new
-organization receiving the license and software assets is of the same or smaller size and serving a same or smaller size client base. If the new organization or client base
-is larger, terms and fees for this License will have to be renegotiated and adjusted accordingly.
-
-Your GiAI 1.1 Transferrable Ethical Commercial License will be terminated if either organization violates Canadian Legal Restrictions on Software Development and
-Deployment, or if their jurisdiction violates fundamental human rights as described above.
-
-This Sample GiAI 1.1 Transferrable Ethical Commercial License is available at the following URLs:
-
-	https://msobkow.github.io/mark-stephen-sobkows-licenses/
-	https://github.com/msobkow/server.markhome.giai/blob/main/Sample-GiAI-1.1-Transferrable-Ethical-Commercial-License.txt
-
 A GiAI 1.1 Transferrable Ethical Commercial License would be applied to any project source or binary code
 including driver data in various forms, standard programming language source files, build and packaging
 configuration scripts, binary code in the form of executables, shared libraries, .DLLs, statically linked
