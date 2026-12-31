@@ -1,50 +1,109 @@
-Sample-GiAI-v1_1-Ethical-Commercial-Deployment-License
+Sample-GiAI-1.1-Ethical-Commercial-Deployment-License
 
-Copyright (c) 2016-2027 Mark Stephen Sobkow (mailto:mark.sobkow@gmail.com)
+Copyright (c) 2016-2027 Mark Stephen Sobkow (mail:mark.sobkow@gmail.com)
 
 LICENSE INFORMATION
 
-The Sample GiAI v1_1 Ethical Commercial Deployment License applies to any project source code for a covered GiAI Library General Public Licensed module or a
-GiAI General Public Licensed module, or a group of variously licensed modules, including driver data modules in various forms, standard programming language source
-files, build and packaging configuration scripts, binary code in the form of executables, shared libraries, .DLLs, statically linked libraries, executables in
-various forms and for various loaders, and all manner of archiving formats used to package and bundle sets of files for distribution requires that users, developers,
-integrators, or distributors of any kind rely on from this code base must comply with International Human Rights Treaties as signed on to by Canada and interpreted
-by our Supreme Court of Canada, usually through Canadian Charter of Rights cases.
+A GiAI 1.1 Ethical Commercial Deployment License would be applied to any project source or binary code
+including driver data in various forms, standard programming language source files, build and packaging
+configuration scripts, binary code in the form of executables, shared libraries, .DLLs, statically linked
+libraries, executables in various forms and for various loaders, and all manner of archiving formats used
+to package and bundle sets of files for distribution requires that users, developers, integrators, or
+distributors of any kind that rely on code from this code base must comply with International Human Rights
+Treaties as signed on to by Canada and interpreted by our Supreme Court of Canada, usually through Canadian
+Charter of Rights cases.
 
-The Canadian Charter of Rights isn't a perfect document, but in combination with our Treaty Agreements and Supreme Court interpretations, it provides solid guarantees of
-mutual respect, a healthy environment, the opportunities for personal growth and gain, the right to own property, the right to make political and religious
-choices as you see fit, and to expect to be treated with a modicum of courtesy in public. These rights don't just apply to Canadian Citizens, but to anybody who is
-in Canada that is a Human Being regardless of race, creed, sex, or sexual orientation.  The sole exception I impose to the usual Supreme Court of Canada rulings is that
-the GiAI Ethical license DO NOT recognize the use of the "Notwithstanding Clause" of the Canadian Constitution to override the HUMAN RIGHTS guaranteed by the Canadian
-Charter of Rights. Human Rights are endemic to being a human being and may NOT be overridden nor taken away at the stroke of a pen by any level of government in Canada.
+The Canadian Charter of Rights isn’t a perfect document, but in combination with the Treaty Agreements
+Canada has signed and Supreme Court interpretations, it provides solid guarantees of mutual respect, a
+healthy environment, the opportunities for personal growth and gain, the right to own property, the right
+to make political and religious choices as you see fit (though not necessarily the right to vote), and to
+expect to be treated with a modicum of courtesy in public. These rights don’t just apply to Canadian
+Citizens, but to anybody who is in Canada that is a Human Being regardless of race, creed, sex, or sexual
+orientation. The sole exception imposed on the usual Supreme Court of Canada rulings is that the GiAI
+Ethical Clause and Licenses DO NOT recognize the use of the “Notwithstanding Clause” of the Canadian
+Constitution to override the HUMAN RIGHTS guaranteed by the Canadian Charter of Rights. Human Rights
+are endemic to being a human being and may NOT be overridden nor taken away at the stroke of a pen
+by any level of government in Canada.
 
 Period. No exceptions.
 
 Our Human Rights are a key aspect of what it means to be Canadian.
 
-Only civilized nations that respect human rights as described by the Canadian Charter of Rights and interpreted by the Canadian Supreme Court are allowed access to the
-GiAI technology, with or without an assigned copy of this License. If your nation is guilty of war crimes, genocide, invading other nations, assaulting other nations
-physically, psychologically, or financially, or any other similar violation of the fundamental human right to life and the pursuit of a happy, secure, safe environment
-to enjoy it in, you are denied access until such time as you can demonstrate consistently civilized behaviour and that the systemic Human Rights Issues with your Nation,
-State, Territory, Province, District, or Region have been addressed and will not recur. Until such time as the issues have been addressed, no business, organization,
-group, department, government, agency, or other legal entity within the boundaries of the affected legal domain has the authority to leverage or even possess GiAI technology.
+Because the key technologies of GiAI are licensed under Ethical terms, only civilized nations that respect
+human rights as described by the Canadian Charter of Rights as interpreted by the Canadian Supreme Court
+are allowed access to the GiAI technology. If your nation is guilty of war crimes, genocide, invading other
+nations, assaulting other nations physically, psychologically, or financially, or any other similar
+violation of the fundamental human right to life and the pursuit of a happy, secure, safe environment to
+enjoy it in, you are denied access until such time as you can demonstrate consistently civilized behaviour
+and that the systemic Human Rights Issues with your Nation, State, Territory, Province, District, or Region
+have been addressed and will not recur. Until such time as the issues have been addressed, no business,
+organization, group, department, government, agency, or other legal entity within the boundaries of the
+affected legal domain has the authority to leverage or even possess GiAI technology. The First Step to
+demonstrating that a nation has changed its ways is when the leadership responsible for the atrocities is
+rendered to the International Criminal Court for processing of any charges that have been laid against them.
 
-This Sample GiAI v1_1 Ethical Commercial Deployment License will be terminated if the organization is rebranded, merged, or restructured, or if you violate International
-or Canadian Legal Restrictions on Software Development and Deployment, or if your nation violates fundamental human rights as described above. An Ethical Deployment License
-grants the right to leverage the GiAI technology on internal and external projects, with an unmodified GiAI code base, deriving application extensions and enhancements by extending
-and incorporating the public interfaces of the covered unmodified GiAI General Public Licensed code. You have the right to include the unmodified GiAI code modules covered by the License
-as part of your delivered application. An Ethical Commercial Deployment License is not necessary for GiAI v1_1 Library General Public Licensed code.
+As with the case of the Canadian “Notwithstanding Clause”, the GiAI 1.1 Ethical Licenses do NOT recognize
+any nation’s claims to have a “veto” over ICC charges and proceedings. NO NATION and NO ADMINISTRATION is
+above International Law and the Treaties that a Nation’s Leadership has agreed to and signed on to over the
+years. In particular, cases where one individual claims sole authority to abrogate the terms of those
+agreements are considered to be of no legal value, as they attempt to override the rule of the people with
+the will of an individual who has demonstrated their intent to break those restraints by withdrawing from
+the treaties. Such cases are particularly abhorrent, as they demonstrate premeditation and planning of the
+brutal and malevolent behaviour.
 
-This Sample GiAI v1_1 Ethical Commercial Deployment License is available at the following URLs:
+Your GiAI 1.1 Ethical Commercial Deployment License would be terminated if the organization is rebranded,
+merged, or restructured, or if you violated International or Canadian Legal Restrictions on Software
+Development and Deployment, or if your jurisdiction violates fundamental human rights as described above.
+An Ethical Commercial Deployment License would grant the right to leverage the GiAI technology on internal and
+external projects, with an unmodified GiAI code base, deriving application extensions and enhancements by
+extending and incorporating the public interfaces of the covered unmodified GiAI code modules. You would
+have the right to include the unmodified GiAI code modules covered by the License as part of your delivered
+application. An Ethical Commercial Deployment License is not necessary for GiAI 1.1 Library General
+Public Licensed code.
+
+Unlike the GiAI 1.1 Ethical Commercial Development Licenses, your GiAI 1.1 Ethical Commercial Deployment
+License would NOT be terminated if you allowed anyone other than direct employees and legal representatives
+of the organization to access the code and applications so derived from the covered non-Library General
+Public Licensed code bases. The whole point of the Ethical Commercial Development License is to let you
+build on the non-Library code for your application and code base and publish and deploy that application
+as you see fit.
+
+This Sample GiAI 1.1 Ethical Commercial Deployment License is available at the following URLs:
 
 	https://msobkow.github.io/mark-stephen-sobkows-licenses/
-	https://github.com/msobkow/server.markhome.giai/blob/main/sample-giai-v1_1-ethical-commercial-deployment-license.txt
+	https://github.com/msobkow/server.markhome.giai/blob/main/Sample-GiAI-1.1-Ethical-Commercial-Deployment-License.txt
 
-This License only grants authorization over the technology copyright by Mark Stephen Sobkow as part of the GiAI v1_1 Project. It does not imply any authorization to modify or
-alter or incorporate third party components this software references and leverages under their various copyrights and licenses.
+The following GiAI 1.1 Ethical Licenses and Clauses can be viewed as well:
 
-Unless required by applicable law or agreed to in writing, software distributed under the Sample GiAI v1_1 Ethical Deployment License is distributed on an "AS IS" BASIS, WITHOUT
-WARRANTIES OF ANY KIND, either express or implied, unless required by International Law and Treaty Agreements with Canada as a Signatory as interpreted by the International
-Criminal Court, the Canadian Constition, the Canadian Charter of Rights, or Canadian Federal Law as interpreted by our Supreme Court of Canada.
+	https://github.com/msobkow/server.markhome.giai/blob/main/GiAI-1.1-Ethical-Clause.txt
+	https://github.com/msobkow/server.markhome.giai/blob/main/GiAI-1.1-Ethical-General-Public-License.txt
+	https://github.com/msobkow/server.markhome.giai/blob/main/GiAI-1.1-Ethical-Library-General-Public-License.txt
+	https://github.com/msobkow/server.markhome.giai/blob/main/GiAI-1.1-Ethical-Proprietary-License.txt
+	https://github.com/msobkow/server.markhome.giai/blob/main/Sample-GiAI-1.1-Ethical-Commercial-Development-License.txt
+	https://github.com/msobkow/server.markhome.giai/blob/main/Sample-GiAI-1.1-Ethical-Commercial-Deployment-License.txt
+	https://github.com/msobkow/server.markhome.giai/blob/main/Sample-GiAI-1.1-Ethical-Commercial-Distribution-License.txt
+	https://github.com/msobkow/server.markhome.giai/blob/main/Sample-GiAI-1.1-Transferrable-Ethical-Commercial-License.txt
 
-SPDX-License-Identifier: LicenseRef-Sample-GiAI-v1_1-Ethical-Commercial-Deployment-License
+You may obtain copies of the GNU General Public and GNU Library General Public Licenses at the following URLs if copies
+have not been included but apply to files within this source code module as indicated by their header text:`
+
+    http://gnu.org/licenses/gpl-3.0.txt
+    http://gnu.org/licenses/lgpl-3.0.txt
+
+You may obtain copies of the Apache License at the following URL if copies have not been included with this source code
+module but the Apache 2.0 License is applied by the source code headers of individual files within this code base
+(configuration file templates are the most common case):
+
+	https://www.apache.org/licenses/LICENSE-2.0.txt
+
+This License only grants authorization over the technology copyright by Mark Stephen Sobkow as part of the
+GiAI 1.1 Project. It does not imply any authorization to modify or alter or incorporate third party components
+this software references and leverages under their various copyrights and licenses.
+
+Unless required by applicable law or agreed to in writing, software distributed under the GiAI 1.1 Ethical
+Licenses is distributed on an “AS IS” BASIS, WITHOUT WARRANTIES OF ANY KIND, either express or implied, unless
+required by International Law and Treaty Agreements with Canada as a Signatory as interpreted by the International
+Criminal Court, the Canadian Constition, the Canadian Charter of Rights, or Canadian Federal Law as interpreted by
+our Supreme Court of Canada.
+
+SPDX-License-Identifier: LicenseRef-Sample-GiAI-1.1-Ethical-Commercial-Deployment-License
